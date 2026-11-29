@@ -1,0 +1,54 @@
+
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "zoomit",
+      "name": "زومیت",
+      "feed": "https://www.zoomit.ir/feed/",
+      "category": "technology",
+      "language": "fa",
+      "enabled": true
+    },
+    {
+      "id": "digiato",
+      "name": "دیجیاتو",
+      "feed": "https://digiato.com/feed/",
+      "category": "technology",
+      "language": "fa",
+      "enabled": true
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "feed": "https://www.theverge.com/rss/index.xml",
+      "category": "technology",
+      "language": "en",
+      "enabled": true
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "feed": "https://techcrunch.com/feed/",
+      "category": "technology",
+      "language": "en",
+      "enabled": true
+    },
+    {
+      "id": "ars-technica",
+      "name": "Ars Technica",
+      "feed": "https://feeds.arstechnica.com/arstechnica/index",
+      "category": "technology",
+      "language": "en",
+      "enabled": true
+    },
+    {
+      "id": "mit-technology-review",
+      "name": "MIT Technology Review",
+      "feed": "https://www.technologyreview.com/feed/",
+      "category": "technology",
+      "language": "en",
+      "enabled": true
+    }
+  ]
+}
