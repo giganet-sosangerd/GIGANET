@@ -1,5 +1,5 @@
 
-name: GIGANET News Update
+name: GIGANET News
 
 on:
   schedule:
