@@ -1,0 +1,32 @@
+
+name: GIGANET News
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update news
+        run: python scripts/update-news.py
+
+      - name: Save updated news
+        run: |
+          git config user.name "GIGANET News Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add news-data.json
+          git diff --cached --quiet || git commit -m "Update GIGANET news"
+          git push
