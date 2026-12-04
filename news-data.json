@@ -1,96 +1,105 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T00:08:18.796538+00:00",
+  "updatedAt": "2026-12-04T01:37:56.409782+00:00",
   "items": [
     {
-      "id": "1d455940003fd12010d4",
-      "title": "Silicon Valley, is this your king?",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
-      "source": "The Verge",
+      "id": "0e69dad5849833375961",
+      "title": "Our 24 favorite Michael Caine performances",
+      "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
+      "source": "Ars Technica",
       "category": "technology",
       "language": "en",
-      "published": "2026-12-03T18:15:00-05:00"
+      "published": "Wed, 02 Dec 2026 21:59:12 +0000"
     },
     {
-      "id": "ab09283efa5ed0cec9b6",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
-      "source": "The Verge",
+      "id": "8f47249cbefc4a269df4",
+      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
+      "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
+      "source": "Ars Technica",
       "category": "technology",
       "language": "en",
-      "published": "2026-12-03T17:59:14-05:00"
+      "published": "Wed, 02 Dec 2026 21:41:40 +0000"
     },
     {
-      "id": "b93f9eeb5bbc17f71828",
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was […]",
-      "source": "The Verge",
+      "id": "9d8f863aee94bf5bc63e",
+      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
+      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
+      "source": "Ars Technica",
       "category": "technology",
       "language": "en",
-      "published": "2026-12-03T16:47:18-05:00"
+      "published": "Wed, 02 Dec 2026 20:35:19 +0000"
     },
     {
-      "id": "d3f2307ddafc899f0d11",
-      "title": "Congress to Jensen: Seriously?",
-      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the first few […]",
-      "source": "The Verge",
+      "id": "ace6b6732f4a34e3a1c6",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "source": "Ars Technica",
       "category": "technology",
       "language": "en",
-      "published": "2026-12-03T16:36:56-05:00"
+      "published": "Wed, 02 Dec 2026 19:21:36 +0000"
     },
     {
-      "id": "eb42f1de368134421795",
-      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
-      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled \"How Gaming Prepared Me for the Business […]",
-      "source": "The Verge",
+      "id": "b09a78c4eeaf60080b4a",
+      "title": "How renewables can work together for cheaper power",
+      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are…",
+      "source": "MIT Technology Review",
       "category": "technology",
       "language": "en",
-      "published": "2026-12-03T16:33:10-05:00"
+      "published": "Wed, 02 Dec 2026 17:01:00 +0000"
     },
     {
-      "id": "fbdc7f5c84f2bb7d30fc",
-      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
-      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the prospect of equipping […]",
-      "source": "The Verge",
+      "id": "2aeb103a05f0a20720ee",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…",
+      "source": "MIT Technology Review",
       "category": "technology",
       "language": "en",
-      "published": "2026-12-03T16:28:07-05:00"
+      "published": "Wed, 02 Dec 2026 13:10:00 +0000"
     },
     {
-      "id": "94bcc8641b1b8f6ddf04",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
-      "source": "The Verge",
+      "id": "55262ba6b813e9def7a5",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look…",
+      "source": "MIT Technology Review",
       "category": "technology",
       "language": "en",
-      "published": "2026-12-03T15:22:46-05:00"
+      "published": "Wed, 02 Dec 2026 10:00:00 +0000"
     },
     {
-      "id": "f1318df539535fd6bfd3",
-      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
-      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must […]",
-      "source": "The Verge",
+      "id": "2e90d8a4a2f792a83503",
+      "title": "Building the next cognitive network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherent...",
+      "source": "MIT Technology Review",
       "category": "technology",
       "language": "en",
-      "published": "2026-12-03T15:13:23-05:00"
+      "published": "Tue, 01 Dec 2026 15:00:00 +0000"
     },
     {
-      "id": "07f12cb937b11a775b56",
-      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, […]",
-      "source": "The Verge",
+      "id": "6b0d891a82aca919188e",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
+      "source": "MIT Technology Review",
       "category": "technology",
       "language": "en",
-      "published": "2026-12-03T13:42:42-05:00"
+      "published": "Tue, 01 Dec 2026 13:10:00 +0000"
     },
     {
-      "id": "e80007847ac4e2bdf452",
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]",
-      "source": "The Verge",
+      "id": "7796d838d19118741e8b",
+      "title": "Securing the enterprise with AI detection and response",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
+      "source": "MIT Technology Review",
       "category": "technology",
       "language": "en",
-      "published": "2026-12-03T13:00:00-05:00"
+      "published": "Tue, 01 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "id": "869fa5709944f22bd646",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
+      "source": "MIT Technology Review",
+      "category": "technology",
+      "language": "en",
+      "published": "Tue, 01 Dec 2026 12:00:00 +0000"
     },
     {
       "id": "d6cdfddf3df8b6d68ee7",
@@ -102,6 +111,15 @@
       "published": "Thu, 03 Dec 2026 23:49:46 +0000"
     },
     {
+      "id": "06ce48c0daf7cfd6c129",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "Thu, 03 Dec 2026 22:46:16 +0000"
+    },
+    {
       "id": "8b993fb8bb0ebe5e7c01",
       "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
       "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
@@ -109,6 +127,15 @@
       "category": "technology",
       "language": "en",
       "published": "Thu, 03 Dec 2026 22:46:02 +0000"
+    },
+    {
+      "id": "3c957b4b80ed4b88dd49",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "Thu, 03 Dec 2026 22:27:30 +0000"
     },
     {
       "id": "b13ba83398a69013c209",
@@ -147,6 +174,42 @@
       "published": "Thu, 03 Dec 2026 21:43:28 +0000"
     },
     {
+      "id": "a644c4e08a673cd6018e",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "Thu, 03 Dec 2026 21:38:30 +0000"
+    },
+    {
+      "id": "aa7fb4a0a52b9af47a3c",
+      "title": "Two intact royal tombs discovered in Guatemalan jungle",
+      "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "Thu, 03 Dec 2026 20:35:00 +0000"
+    },
+    {
+      "id": "d2485eae04616677770f",
+      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+      "summary": "Happy Rocky Day!",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "Thu, 03 Dec 2026 20:22:32 +0000"
+    },
+    {
+      "id": "e771b1b19915dad84f87",
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "summary": "Google is addressing several notable pain points in its new laptop OS.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "Thu, 03 Dec 2026 20:01:42 +0000"
+    },
+    {
       "id": "d2473b0fef1d2773184b",
       "title": "The most important indicator in AI hasn’t turned red yet",
       "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
@@ -165,6 +228,33 @@
       "published": "Thu, 03 Dec 2026 19:52:11 +0000"
     },
     {
+      "id": "b3fa93fc024885bb592d",
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "Thu, 03 Dec 2026 19:50:34 +0000"
+    },
+    {
+      "id": "419f1e991c7ed7539a6d",
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "Thu, 03 Dec 2026 19:28:02 +0000"
+    },
+    {
+      "id": "601cb41c91f1e2dcaf56",
+      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+      "summary": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "Thu, 03 Dec 2026 19:17:46 +0000"
+    },
+    {
       "id": "e5de46e58b81fc88bd3c",
       "title": "YouTube TV’s base plan price is increasing by $7",
       "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
@@ -181,6 +271,15 @@
       "category": "technology",
       "language": "en",
       "published": "Thu, 03 Dec 2026 19:02:41 +0000"
+    },
+    {
+      "id": "094d5cb14035e559752f",
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "Thu, 03 Dec 2026 18:39:06 +0000"
     },
     {
       "id": "8f2c3fae1c9c4be8aa15",
@@ -264,105 +363,6 @@
       "published": "Thu, 03 Dec 2026 15:17:42 +0000"
     },
     {
-      "id": "ab588bf038e299357e2e",
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-      "source": "TechCrunch",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 14:20:33 +0000"
-    },
-    {
-      "id": "06ce48c0daf7cfd6c129",
-      "title": "The NSA's six steps to prepare for post-quantum cryptography",
-      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 22:46:16 +0000"
-    },
-    {
-      "id": "3c957b4b80ed4b88dd49",
-      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 22:27:30 +0000"
-    },
-    {
-      "id": "a644c4e08a673cd6018e",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 21:38:30 +0000"
-    },
-    {
-      "id": "aa7fb4a0a52b9af47a3c",
-      "title": "Two intact royal tombs discovered in Guatemalan jungle",
-      "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 20:35:00 +0000"
-    },
-    {
-      "id": "d2485eae04616677770f",
-      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
-      "summary": "Happy Rocky Day!",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 20:22:32 +0000"
-    },
-    {
-      "id": "e771b1b19915dad84f87",
-      "title": "Google gives Googlebook OS some much-needed attention in big December update",
-      "summary": "Google is addressing several notable pain points in its new laptop OS.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 20:01:42 +0000"
-    },
-    {
-      "id": "b3fa93fc024885bb592d",
-      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
-      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 19:50:34 +0000"
-    },
-    {
-      "id": "419f1e991c7ed7539a6d",
-      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 19:28:02 +0000"
-    },
-    {
-      "id": "601cb41c91f1e2dcaf56",
-      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
-      "summary": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 19:17:46 +0000"
-    },
-    {
-      "id": "094d5cb14035e559752f",
-      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 18:39:06 +0000"
-    },
-    {
       "id": "0176a0fa0afed424b0eb",
       "title": "Ford issues massive recall after exhaust leaks kill two",
       "summary": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
@@ -381,6 +381,15 @@
       "published": "Thu, 03 Dec 2026 14:50:20 +0000"
     },
     {
+      "id": "ab588bf038e299357e2e",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "source": "TechCrunch",
+      "category": "technology",
+      "language": "en",
+      "published": "Thu, 03 Dec 2026 14:20:33 +0000"
+    },
+    {
       "id": "73b5540fadc2d286a25f",
       "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
       "summary": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
@@ -388,69 +397,6 @@
       "category": "technology",
       "language": "en",
       "published": "Thu, 03 Dec 2026 14:00:19 +0000"
-    },
-    {
-      "id": "e62d9e7b3b3d8dacbe21",
-      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-      "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 12:15:38 +0000"
-    },
-    {
-      "id": "d40814c05e1a47414d4e",
-      "title": "Amazon just broke its own record for the largest launch contract in history",
-      "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 10:31:08 +0000"
-    },
-    {
-      "id": "1538b60c307e334b9ab7",
-      "title": "Here's what we know about China's recent test of a space weapon",
-      "summary": "The test unfolded several hundred miles above Earth in late October.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Thu, 03 Dec 2026 00:54:35 +0000"
-    },
-    {
-      "id": "0e69dad5849833375961",
-      "title": "Our 24 favorite Michael Caine performances",
-      "summary": "The beloved actor and two-time Oscar winner died at the age of 93.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Wed, 02 Dec 2026 21:59:12 +0000"
-    },
-    {
-      "id": "8f47249cbefc4a269df4",
-      "title": "Independent testing shows Army detonation didn’t spread lead through Iowa",
-      "summary": "The EPA said all of its data also shows no evidence of lead deposition.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Wed, 02 Dec 2026 21:41:40 +0000"
-    },
-    {
-      "id": "9d8f863aee94bf5bc63e",
-      "title": "Court forces Kalshi to stop offering underage sports gambling in New York",
-      "summary": "NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Wed, 02 Dec 2026 20:35:19 +0000"
-    },
-    {
-      "id": "ace6b6732f4a34e3a1c6",
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-      "source": "Ars Technica",
-      "category": "technology",
-      "language": "en",
-      "published": "Wed, 02 Dec 2026 19:21:36 +0000"
     },
     {
       "id": "30c810b4a78b9e391f3c",
@@ -480,67 +426,481 @@
       "published": "Thu, 03 Dec 2026 13:10:00 +0000"
     },
     {
-      "id": "b09a78c4eeaf60080b4a",
-      "title": "How renewables can work together for cheaper power",
-      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are…",
-      "source": "MIT Technology Review",
+      "id": "e62d9e7b3b3d8dacbe21",
+      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+      "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+      "source": "Ars Technica",
       "category": "technology",
       "language": "en",
-      "published": "Wed, 02 Dec 2026 17:01:00 +0000"
+      "published": "Thu, 03 Dec 2026 12:15:38 +0000"
     },
     {
-      "id": "2aeb103a05f0a20720ee",
-      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…",
-      "source": "MIT Technology Review",
+      "id": "d40814c05e1a47414d4e",
+      "title": "Amazon just broke its own record for the largest launch contract in history",
+      "summary": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+      "source": "Ars Technica",
       "category": "technology",
       "language": "en",
-      "published": "Wed, 02 Dec 2026 13:10:00 +0000"
+      "published": "Thu, 03 Dec 2026 10:31:08 +0000"
     },
     {
-      "id": "55262ba6b813e9def7a5",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look…",
-      "source": "MIT Technology Review",
+      "id": "1538b60c307e334b9ab7",
+      "title": "Here's what we know about China's recent test of a space weapon",
+      "summary": "The test unfolded several hundred miles above Earth in late October.",
+      "source": "Ars Technica",
       "category": "technology",
       "language": "en",
-      "published": "Wed, 02 Dec 2026 10:00:00 +0000"
+      "published": "Thu, 03 Dec 2026 00:54:35 +0000"
     },
     {
-      "id": "2e90d8a4a2f792a83503",
-      "title": "Building the next cognitive network",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherent...",
-      "source": "MIT Technology Review",
+      "id": "651af21b5cfa3caba029",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "source": "TechCrunch",
       "category": "technology",
       "language": "en",
-      "published": "Tue, 01 Dec 2026 15:00:00 +0000"
+      "published": "2026-12-04T00:38:56+00:00"
     },
     {
-      "id": "6b0d891a82aca919188e",
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
-      "source": "MIT Technology Review",
-      "category": "technology",
+      "id": "cc2b04bff32fdacedc46",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "source": "TechCrunch",
+      "category": "hardware",
       "language": "en",
-      "published": "Tue, 01 Dec 2026 13:10:00 +0000"
+      "published": "2026-12-04T00:35:52+00:00"
     },
     {
-      "id": "7796d838d19118741e8b",
-      "title": "Securing the enterprise with AI detection and response",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
-      "source": "MIT Technology Review",
+      "id": "7d90f4cce3eee6f5aa96",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "source": "TechCrunch",
       "category": "technology",
       "language": "en",
-      "published": "Tue, 01 Dec 2026 13:00:00 +0000"
+      "published": "2026-12-04T00:14:12+00:00"
     },
     {
-      "id": "869fa5709944f22bd646",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
-      "source": "MIT Technology Review",
+      "id": "c51a92da80a9efaa4219",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said […]",
+      "source": "The Verge",
       "category": "technology",
       "language": "en",
-      "published": "Tue, 01 Dec 2026 12:00:00 +0000"
+      "published": "2026-12-04T00:06:25+00:00"
+    },
+    {
+      "id": "59ee3950ad2428070869",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "source": "TechCrunch",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T23:49:46+00:00"
+    },
+    {
+      "id": "1d455940003fd12010d4",
+      "title": "Silicon Valley, is this your king?",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+      "source": "The Verge",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T23:15:00+00:00"
+    },
+    {
+      "id": "3049534b057d1f633fda",
+      "title": "ساعت کلاسیک جی‌شاک با طراحی متفاوت و رنگ‌های صورتی و آبی بازآفرینی شد",
+      "summary": "کاسیو با همکاری برند پوشاک استریت‌ویر CLOT، ساعت مچی جدیدی را با صفحه‌ی گرادیانی و طراحی الهام‌گرفته از الگوهای بومی رونمایی کرد.",
+      "source": "زومیت",
+      "category": "technology",
+      "language": "fa",
+      "published": "2026-12-03T23:15:00+00:00"
+    },
+    {
+      "id": "ab09283efa5ed0cec9b6",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+      "source": "The Verge",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T22:59:14+00:00"
+    },
+    {
+      "id": "6d210ac5b1858d737360",
+      "title": "The NSA's six steps to prepare for post-quantum cryptography",
+      "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T22:46:16+00:00"
+    },
+    {
+      "id": "c794d22e24dcfe9715e2",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+      "source": "TechCrunch",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T22:46:02+00:00"
+    },
+    {
+      "id": "1b2fe5e5c926758cc0ef",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T22:27:30+00:00"
+    },
+    {
+      "id": "adf2b8351cf17f13e3d8",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "source": "TechCrunch",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T22:22:38+00:00"
+    },
+    {
+      "id": "df58ad654fe76ad440c2",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "source": "TechCrunch",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T22:10:01+00:00"
+    },
+    {
+      "id": "78d6877d755e0a3b4b20",
+      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
+      "source": "TechCrunch",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T21:58:21+00:00"
+    },
+    {
+      "id": "b93f9eeb5bbc17f71828",
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was […]",
+      "source": "The Verge",
+      "category": "hardware",
+      "language": "en",
+      "published": "2026-12-03T21:47:18+00:00"
+    },
+    {
+      "id": "852b8fc1954bc8fb9c32",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "source": "TechCrunch",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T21:43:28+00:00"
+    },
+    {
+      "id": "858446e88e147c07040e",
+      "title": "ساعت جدید لنوو بدون نیاز به گوشی تماس می‌گیرد و پیامک ارسال می‌کند",
+      "summary": "لنوو ساعت هوشمند Watch Sport 2 را با نمایشگر اولد، پشتیبانی از eSIM و شارژدهی ۱۰ روزه رونمایی کرد.",
+      "source": "زومیت",
+      "category": "hardware",
+      "language": "fa",
+      "published": "2026-12-03T21:40:00+00:00"
+    },
+    {
+      "id": "cd3cca152b314f77a6fa",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T21:38:30+00:00"
+    },
+    {
+      "id": "d3f2307ddafc899f0d11",
+      "title": "Congress to Jensen: Seriously?",
+      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the first few […]",
+      "source": "The Verge",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T21:36:56+00:00"
+    },
+    {
+      "id": "eb42f1de368134421795",
+      "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+      "summary": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down. Gillett, who in 2019 published a blog post titled \"How Gaming Prepared Me for the Business […]",
+      "source": "The Verge",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T21:33:10+00:00"
+    },
+    {
+      "id": "fbdc7f5c84f2bb7d30fc",
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the prospect of equipping […]",
+      "source": "The Verge",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T21:28:07+00:00"
+    },
+    {
+      "id": "ccb2835acec7b74814df",
+      "title": "گنجینه ۴۰۰ ترابایتی گایا؛ دانشمندان بزرگ‌ترین نقشه کهکشان راه شیری را منتشر کردند",
+      "summary": "هرچند مأموریت تلسکوپ گایا سال گذشته به پایان رسید، یافته‌های تازه آن از انوع اجرام راه شیری، قرار است نسل‌های آینده اخترشناسان را تحت‌تأثیر قرار دهد.",
+      "source": "زومیت",
+      "category": "technology",
+      "language": "fa",
+      "published": "2026-12-03T21:05:00+00:00"
+    },
+    {
+      "id": "3f633f3aa856bb8608ba",
+      "title": "Two intact royal tombs discovered in Guatemalan jungle",
+      "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T20:35:00+00:00"
+    },
+    {
+      "id": "94bcc8641b1b8f6ddf04",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
+      "source": "The Verge",
+      "category": "ai",
+      "language": "en",
+      "published": "2026-12-03T20:22:46+00:00"
+    },
+    {
+      "id": "a4b9721b0c210e8a1c42",
+      "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+      "summary": "Happy Rocky Day!",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T20:22:32+00:00"
+    },
+    {
+      "id": "f1318df539535fd6bfd3",
+      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must […]",
+      "source": "The Verge",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T20:13:23+00:00"
+    },
+    {
+      "id": "bc186ee3c1f4158715ab",
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "summary": "Google is addressing several notable pain points in its new laptop OS.",
+      "source": "Ars Technica",
+      "category": "hardware",
+      "language": "en",
+      "published": "2026-12-03T20:01:42+00:00"
+    },
+    {
+      "id": "954a5cab6888cd47b95a",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "source": "TechCrunch",
+      "category": "hardware",
+      "language": "en",
+      "published": "2026-12-03T19:59:55+00:00"
+    },
+    {
+      "id": "217bba9995eb6cd40d0a",
+      "title": "بحران رم، بازار کامپیوترهای اقتصادی را به مرز نابودی کشانده است",
+      "summary": "گزارش جدید موسسه‌ی IDC از کاهش چشمگیر عرضه‌ی کامپیوترهای شخصی و تداوم بحران کمبود حافظه به دلیل تقاضای هوش مصنوعی حکایت دارد.",
+      "source": "زومیت",
+      "category": "ai",
+      "language": "fa",
+      "published": "2026-12-03T19:55:00+00:00"
+    },
+    {
+      "id": "29eed7593d93fa8426fa",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "source": "TechCrunch",
+      "category": "hardware",
+      "language": "en",
+      "published": "2026-12-03T19:52:11+00:00"
+    },
+    {
+      "id": "975ea570db17371eec23",
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T19:50:34+00:00"
+    },
+    {
+      "id": "d89b167c781b6c37fe04",
+      "title": "تحقیق جدید: کمبود ویتامین D می‌تواند مدت خواب شبانه را کاهش دهد",
+      "summary": "بررسی خواب ۴۶۰ بزرگسال نشان می‌دهد افرادی که ویتامین D بیشتری در خون دارند، شب‌ها طولانی‌تر می‌خوابند و کمتر بیدار می‌مانند. The post تحقیق جدید: کمبود ویتامین D می‌تواند مدت خواب شبانه را کاهش دهد appeared first on دیجیاتو .",
+      "source": "دیجیاتو",
+      "category": "technology",
+      "language": "fa",
+      "published": "2026-12-03T19:30:00+00:00"
+    },
+    {
+      "id": "daa54b8bcfd88f05d4a4",
+      "title": "فناوری برای چه کسی ساخته شده است؟",
+      "summary": "بی‌توجهی به اصول طراحی فراگیر در محصولات فیزیکی و دیجیتال، استفاده مستقل افراد دارای معلولیت از فناوری‌های مدرن را با موانع جدی روبه‌رو کرده است.",
+      "source": "زومیت",
+      "category": "technology",
+      "language": "fa",
+      "published": "2026-12-03T19:28:52+00:00"
+    },
+    {
+      "id": "870295f40c4ed73bcc53",
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T19:28:02+00:00"
+    },
+    {
+      "id": "4e367a9faac0055bd530",
+      "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+      "summary": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T19:17:46+00:00"
+    },
+    {
+      "id": "b872da1101a56edc4f3d",
+      "title": "علم واقعاً چیست؟ حتی دانشمندان هم پاسخ یکسانی ندارند",
+      "summary": "در ارزیابی ۱۸ تعریف از علم مشخص شد دانشمندان بیشتر بر کنجکاوی و حل معما تأکید دارند، اما مردم عادی علم را کشف حقیقت عینی میدانند.",
+      "source": "زومیت",
+      "category": "technology",
+      "language": "fa",
+      "published": "2026-12-03T19:15:00+00:00"
+    },
+    {
+      "id": "0a330435bb4d4bdf164c",
+      "title": "YouTube TV’s base plan price is increasing by $7",
+      "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+      "source": "TechCrunch",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T19:10:41+00:00"
+    },
+    {
+      "id": "79e4c22248989392d412",
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+      "source": "TechCrunch",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T19:02:41+00:00"
+    },
+    {
+      "id": "a1710096d904187ff13e",
+      "title": "لباسشویی همه‌کاره شیائومی با خشک‌کن پیشرفته و قابلیت رفع چروک لباس معرفی شد",
+      "summary": "شیائومی ماشین لباسشویی و خشک‌کن همه‌کاره‌ی Mijia Clothes Care Pro را با ظرفیت ۱۲ کیلوگرم و شست‌وشوی ۴۰ دقیقه‌ای معرفی کرد.",
+      "source": "زومیت",
+      "category": "technology",
+      "language": "fa",
+      "published": "2026-12-03T19:00:00+00:00"
+    },
+    {
+      "id": "ea0ea8972d9d1c166afb",
+      "title": "سرباز رباتیک انسان‌نمای چین رونمایی شد؛ جنگ در کنار گرگ‌های مکانیکی",
+      "summary": "چین از سرباز رباتیک انسان‌نمایی رونمایی کرد که می‌تواند در کنار گرگ‌های رباتیک مأموریت‌های نظامی انجام دهد.",
+      "source": "زومیت",
+      "category": "technology",
+      "language": "fa",
+      "published": "2026-12-03T18:46:12+00:00"
+    },
+    {
+      "id": "07f12cb937b11a775b56",
+      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, […]",
+      "source": "The Verge",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T18:42:42+00:00"
+    },
+    {
+      "id": "47925761b744bb106dd6",
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+      "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+      "source": "Ars Technica",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T18:39:06+00:00"
+    },
+    {
+      "id": "4dbe9a044c337cdf82a9",
+      "title": "ایران به کمک تکنولوژی انویدیا پایگاه‌های آمریکا را هدف قرار داد؛ جنسن هوانگ: احساس وحشتناکی دارم",
+      "summary": "ایران از ماهواره‌ای چینی برای حمله به پایگاه‌های آمریکا استفاده کرده که مدل هوش مصنوعی مرتبط با آن، با تراشه‌های انویدیا آموزش دیده است.",
+      "source": "زومیت",
+      "category": "ai",
+      "language": "fa",
+      "published": "2026-12-03T18:32:17+00:00"
+    },
+    {
+      "id": "450fa08033211160b46d",
+      "title": "آن روی سکه وارن بافت؛ باخت‌های میلیاردی مردی که جادوگر نبود",
+      "summary": "اشتباهات وارن بافت؛ از ضررهای میلیاردی تا فرصت‌های ازدست‌رفته The post آن روی سکه وارن بافت؛ باخت‌های میلیاردی مردی که جادوگر نبود appeared first on دیجیاتو .",
+      "source": "دیجیاتو",
+      "category": "technology",
+      "language": "fa",
+      "published": "2026-12-03T18:30:00+00:00"
+    },
+    {
+      "id": "b681810cec0455a1726f",
+      "title": "گوگل میت با نشانگر جدید، کاربران را از ضبط جلسات مطلع می‌کند",
+      "summary": "گوگل برای افزایش شفافیت در نشست‌های کاری، نشان واحدی برای اعلام ضبط یا پیاده‌سازی متن به تماس‌های پلتفرم میت اضافه کرد.",
+      "source": "زومیت",
+      "category": "technology",
+      "language": "fa",
+      "published": "2026-12-03T18:15:00+00:00"
+    },
+    {
+      "id": "0ff1366e916c4c8f6bc5",
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "summary": "Pillowfort will be available to users aged 18 and above at launch.",
+      "source": "TechCrunch",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T18:00:00+00:00"
+    },
+    {
+      "id": "44e8b03cc199a70b2cb9",
+      "title": "چشم‌بسته با اره‌برقی سیب‌های میان دهان انسان‌ها را بریدند؛ رکوردی وحشت‌آور در گینس!",
+      "summary": "سه رزمی‌کار هندی با بریدن ۲۳ سیب که میان دهان دو نفر قرار داشتند، با اره‌برقی و چشمان بسته، رکوردی دلهره‌آور در گینس ثبت کردند.",
+      "source": "زومیت",
+      "category": "technology",
+      "language": "fa",
+      "published": "2026-12-03T17:50:00+00:00"
+    },
+    {
+      "id": "52727beaeeb77eac06bc",
+      "title": "هوش مصنوعی جدید گوگل، بدون اینترنت به پزشکان کمک می‌کند؛ از تحلیل تصاویر تا بررسی سوابق بیمار",
+      "summary": "گوگل از هوش مصنوعی پزشکی مدجما ۲ با قابلیت تحلیل تصاویر و بررسی سوابق بیماران رونمایی کرد؛ مدلی که حتی بدون اینترنت روی گوشی اجرا می‌شود.",
+      "source": "زومیت",
+      "category": "ai",
+      "language": "fa",
+      "published": "2026-12-03T17:49:09+00:00"
+    },
+    {
+      "id": "31185af801063a2e7c7c",
+      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+      "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+      "source": "TechCrunch",
+      "category": "technology",
+      "language": "en",
+      "published": "2026-12-03T17:40:44+00:00"
+    },
+    {
+      "id": "3fddaca293249a88c0fb",
+      "title": "آلمان «سوپر هوی» اروپایی می‌سازد؛ موشکی ۱۰۰ متری و چندبارمصرف با ظرفیت حمل ۵۰ تن",
+      "summary": "ایزار ایرواسپیس از برنامه ساخت موشک ۱۰۱ متری اسپکتروم سوپر هوی با ظرفیت حمل ۵۰ تن محموله به مدار نزدیک زمین رونمایی کرد.",
+      "source": "زومیت",
+      "category": "technology",
+      "language": "fa",
+      "published": "2026-12-03T17:40:00+00:00"
     }
   ]
 }
