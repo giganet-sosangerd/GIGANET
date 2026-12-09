@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#081426">
+<meta name="description" content="اخبار روز فناوری، هوش مصنوعی و نرم‌افزار در GIGANET">
+<title>اخبار و اطلاعیه‌ها | GIGANET</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#081426;--surface:#10233d;--surface2:#142d49;--border:#244767;--text:#f3f8ff;--muted:#a9bad0;--accent:#38d6c4;--blue:#39b9e8;--shadow:0 12px 35px rgba(0,0,0,.2)}
+body.light{--bg:#f3f6fb;--surface:#fff;--surface2:#eaf1f8;--border:#d5e0eb;--text:#17283b;--muted:#63758a;--shadow:0 12px 35px rgba(30,60,90,.08)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:'Vazirmatn',Tahoma,sans-serif;transition:background .25s,color .25s}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.container{width:min(1050px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:var(--surface);border-bottom:1px solid var(--border);box-shadow:var(--shadow)}
+.navbar{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-size:25px;font-weight:800;color:var(--accent);letter-spacing:2px}.logo small{display:block;font-size:10px;letter-spacing:0;color:var(--muted);font-weight:500}
+.icon-btn,.filter-btn{border:1px solid var(--border);background:var(--surface2);color:var(--text);border-radius:11px;padding:10px 14px}
+main{padding:42px 0 65px}.page-head{text-align:center;margin-bottom:25px}.page-head h1{font-size:clamp(25px,5vw,36px);margin:0 0 10px}.page-head p{color:var(--muted);font-size:13px;line-height:2;margin:0}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:25px 0 18px}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter-btn{font-size:12px}.filter-btn.active{background:var(--accent);color:#06252b;border-color:var(--accent);font-weight:800}
+#newsStatus{font-size:12px;color:var(--muted)}.news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.news-card{background:var(--surface);border:1px solid var(--border);border-radius:17px;padding:19px;min-width:0;box-shadow:var(--shadow)}
+.news-card h2{font-size:16px;line-height:1.9;margin:0 0 10px;color:var(--text)}.news-card p{font-size:13px;line-height:2.1;color:var(--muted);margin:0 0 15px;overflow-wrap:anywhere}
+.news-meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:11px;color:var(--accent);font-size:11px}
+.news-category{display:inline-block;background:var(--surface2);color:var(--blue);border-radius:20px;padding:4px 9px;font-size:10px;margin-bottom:9px}
+.empty{grid-column:1/-1;text-align:center;padding:30px;background:var(--surface);border:1px dashed var(--border);border-radius:15px;color:var(--muted)}
+footer{border-top:1px solid var(--border);padding:24px 10px;text-align:center;color:var(--muted);font-size:12px}
+@media(max-width:600px){.news-grid{grid-template-columns:1fr}.toolbar{align-items:flex-start}.logo{font-size:22px}}
+</style>
+</head>
+<body>
+<header><div class="container navbar">
+<a href="index.html" class="logo">GIGANET<small>دنیای دیجیتال، یک قدم نزدیک‌تر</small></a>
+<div style="display:flex;gap:8px">
+<a class="icon-btn" href="index.html">⌂ صفحه اصلی</a>
+<button class="icon-btn" id="themeBtn" aria-label="تغییر تم">☀️</button>
+</div>
+</div></header>
+<main class="container">
+<div class="page-head"><h1>اخبار و اطلاعیه‌ها</h1><p>گزیده خودکار اخبار فناوری، نرم‌افزار و هوش مصنوعی از منابع معتبر ایرانی و بین‌المللی؛ با نمایش فارسی عنوان و خلاصه خبر</p></div>
+<div class="toolbar">
+<div class="filters" id="filters">
+<button class="filter-btn active" data-category="all">همه خبرها</button>
+<button class="filter-btn" data-category="ai">هوش مصنوعی</button>
+<button class="filter-btn" data-category="software">نرم‌افزار</button>
+<button class="filter-btn" data-category="hardware">سخت‌افزار</button>
+<button class="filter-btn" data-category="education">آموزش</button>
+<button class="filter-btn" data-category="technology">فناوری</button>
+</div>
+<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><span id="newsStatus" role="status" aria-live="polite">در حال دریافت خبرها...</span><button class="icon-btn" id="refreshNews">↻ تازه‌سازی</button></div>
+</div>
+<div class="news-grid" id="newsList"><div class="empty">در حال بارگذاری خبرها...</div></div>
+</main>
+<footer>GIGANET | اخبار فناوری و دنیای دیجیتال</footer>
+<script>
+(function(){
+const body=document.body,themeBtn=document.getElementById('themeBtn');
+function setTheme(t){body.classList.toggle('light',t==='light');themeBtn.textContent=t==='light'?'🌙':'☀️'}
+let saved='dark';try{saved=localStorage.getItem('giganet-theme')||'dark'}catch(e){}
+setTheme(saved);
+themeBtn.addEventListener('click',()=>{const t=body.classList.contains('light')?'dark':'light';try{localStorage.setItem('giganet-theme',t)}catch(e){}setTheme(t)});
+const list=document.getElementById('newsList'),status=document.getElementById('newsStatus'),refresh=document.getElementById('refreshNews');
+let allItems=[],activeCategory='all';
+const labels={ai:'هوش مصنوعی',software:'نرم‌افزار',hardware:'سخت‌افزار',education:'آموزش',technology:'فناوری'};
+function dateText(v){const d=new Date(v);return Number.isNaN(d.getTime())?'تاریخ نامشخص':new Intl.DateTimeFormat('fa-IR',{year:'numeric',month:'short',day:'numeric'}).format(d)}
+function render(){
+ const items=allItems.filter(x=>activeCategory==='all'||x.category===activeCategory);
+ list.innerHTML='';
+ if(!items.length){const e=document.createElement('div');e.className='empty';e.textContent='برای این دسته‌بندی هنوز خبری ثبت نشده است.';list.appendChild(e);return}
+ items.forEach(item=>{
+  const card=document.createElement('article');card.className='news-card';
+  const cat=document.createElement('span');cat.className='news-category';cat.textContent=labels[item.category]||'فناوری';card.appendChild(cat);
+  const title=document.createElement('h2');title.textContent=item.translated_title||item.title||'بدون عنوان';card.appendChild(title);
+  const summary=document.createElement('p');summary.textContent=item.translated_summary||item.summary||'';if(summary.textContent)card.appendChild(summary);
+  const meta=document.createElement('div');meta.className='news-meta';
+  const source=document.createElement('span');source.textContent='منبع: '+(item.source||'نامشخص');
+  const date=document.createElement('time');date.textContent=dateText(item.published);if(item.published)date.dateTime=item.published;
+  meta.append(source,date);card.appendChild(meta);list.appendChild(card);
+ });
+}
+async function load(){
+ refresh.disabled=true;status.textContent='در حال دریافت خبرهای تازه...';
+ try{
+  const res=await fetch('./news-data.json?v='+Date.now(),{cache:'no-store'});if(!res.ok)throw new Error('HTTP '+res.status);
+  const data=await res.json();allItems=(Array.isArray(data.items)?data.items:[]).filter(x=>x&&x.title&&x.source).sort((a,b)=>new Date(b.published||0)-new Date(a.published||0));
+  render();status.textContent=allItems.length+' خبر | به‌روزرسانی: '+dateText(data.updatedAt);
+ }catch(e){list.innerHTML='<div class="empty">دریافت خبرها ممکن نشد. اتصال اینترنت را بررسی و دوباره تلاش کنید.</div>';status.textContent='خطا در دریافت خبرها'}
+ finally{refresh.disabled=false}
+}
+document.querySelectorAll('.filter-btn').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter-btn').forEach(x=>x.classList.remove('active'));btn.classList.add('active');activeCategory=btn.dataset.category;render()}));
+refresh.addEventListener('click',load);load();
+})();
+</script>
+</body></html>
