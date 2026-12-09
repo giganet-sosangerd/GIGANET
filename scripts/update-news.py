@@ -449,10 +449,12 @@ def main():
                             print(
                                 f"TRANSLATION ERROR: {source_name} — {translation_error}"
                             )
-                            translated_title = title
-                            translated_summary = summary
+                            translated_title = ""
+                            translated_summary = ""
                             translation_status = "fallback"
                     else:
+                        translated_title = ""
+                        translated_summary = ""
                         translation_status = "pending"
 
                 item = {
