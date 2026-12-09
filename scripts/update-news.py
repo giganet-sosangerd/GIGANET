@@ -17,6 +17,7 @@ SOURCES_FILE = ROOT / "news-sources.json"
 DATA_FILE = ROOT / "news-data.json"
 
 MAX_ITEMS = 100
+MAX_TRANSLATIONS_PER_RUN = 15
 REQUEST_TIMEOUT = 25
 USER_AGENT = "GIGANET-NewsBot/2.0"
 
@@ -341,6 +342,7 @@ def main():
     success_count = 0
     error_count = 0
     new_count = 0
+    translation_count = 0
 
     for source in source_config.get("sources", []):
 
@@ -421,17 +423,37 @@ def main():
                 translation_status = "original"
 
                 if language == "en":
-                    try:
-                        translated_title = translate_to_persian(title)
-                        translated_summary = translate_to_persian(summary)
+                    previous_item = items_by_id.get(item_id, {})
+                    previous_title = previous_item.get("translated_title", "")
+                    previous_summary = previous_item.get("translated_summary", "")
+
+                    # Reuse completed translations instead of translating the
+                    # same article again on every scheduled update.
+                    if (
+                        previous_item.get("translation_status") == "translated"
+                        and previous_title
+                        and previous_summary
+                    ):
+                        translated_title = previous_title
+                        translated_summary = previous_summary
                         translation_status = "translated"
-                    except Exception as translation_error:
-                        print(
-                            f"TRANSLATION ERROR: {source_name} — {translation_error}"
-                        )
-                        translated_title = title
-                        translated_summary = summary
-                        translation_status = "fallback"
+
+                    # Translate a small batch per run to avoid rate limits.
+                    elif translation_count < MAX_TRANSLATIONS_PER_RUN:
+                        translation_count += 1
+                        try:
+                            translated_title = translate_to_persian(title)
+                            translated_summary = translate_to_persian(summary)
+                            translation_status = "translated"
+                        except Exception as translation_error:
+                            print(
+                                f"TRANSLATION ERROR: {source_name} — {translation_error}"
+                            )
+                            translated_title = title
+                            translated_summary = summary
+                            translation_status = "fallback"
+                    else:
+                        translation_status = "pending"
 
                 item = {
                     "id": item_id,
