@@ -3,6 +3,7 @@ import hashlib
 import html
 import json
 import re
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -202,25 +203,47 @@ def translate_to_persian(value):
         "q": value
     })
 
-    request = urllib.request.Request(
-        "https://translate.googleapis.com/translate_a/single?" + query,
-        headers={"User-Agent": USER_AGENT}
-    )
+    url = "https://translate.googleapis.com/translate_a/single?" + query
 
-    with urllib.request.urlopen(
-        request,
-        timeout=REQUEST_TIMEOUT
-    ) as response:
-        payload = json.loads(response.read().decode("utf-8"))
+    # Slow down requests and retry temporary rate limits.
+    for attempt in range(5):
+        try:
+            time.sleep(2)
 
-    translated = "".join(
-        part[0]
-        for part in payload[0]
-        if part and part[0]
-    )
+            request = urllib.request.Request(
+                url,
+                headers={"User-Agent": USER_AGENT}
+            )
 
-    return clean_text(translated)
+            with urllib.request.urlopen(
+                request,
+                timeout=REQUEST_TIMEOUT
+            ) as response:
+                payload = json.loads(response.read().decode("utf-8"))
 
+            translated = "".join(
+                part[0]
+                for part in payload[0]
+                if part and part[0]
+            )
+
+            return clean_text(translated)
+
+        except urllib.error.HTTPError as error:
+            if error.code != 429 and error.code < 500:
+                raise
+
+            if attempt == 4:
+                raise
+
+            wait_seconds = 10 * (attempt + 1)
+            print(
+                f"Translation temporarily limited (HTTP {error.code}); "
+                f"retrying in {wait_seconds}s"
+            )
+            time.sleep(wait_seconds)
+
+    return value
 
 def infer_category(title, summary, default_category):
     text = f"{title} {summary}".casefold()
