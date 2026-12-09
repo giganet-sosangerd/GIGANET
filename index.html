@@ -197,6 +197,17 @@ footer strong{color:var(--accent)}
  .info-grid{grid-template-columns:1fr}
  .logo{font-size:23px}
 }
+
+/* Automated news */
+.news-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px;color:var(--muted);font-size:12px}
+.news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.news-card{background:var(--surface);border:1px solid var(--border);border-radius:15px;padding:18px;min-width:0}
+.news-card h3{font-size:15px;line-height:1.9;margin:0 0 9px;color:var(--text)}
+.news-card p{font-size:12px;line-height:2;color:var(--muted);margin:0 0 13px;overflow-wrap:anywhere}
+.news-meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:10px;color:var(--accent);font-size:11px}
+.news-empty{grid-column:1/-1;text-align:center;padding:25px;background:var(--surface);border:1px dashed var(--border);border-radius:14px;color:var(--muted);font-size:13px}
+.news-footnote{font-size:11px;line-height:1.9;color:var(--muted);text-align:center;margin:16px 0 0}
+@media(max-width:550px){.news-grid{grid-template-columns:1fr}.news-toolbar{align-items:flex-start}}
 </style>
 </head>
 
@@ -392,20 +403,16 @@ footer strong{color:var(--accent)}
 <section class="section container" id="news">
  <div class="section-head">
   <h2>اخبار و اطلاعیه‌ها</h2>
-  <p>بخش مستقل اطلاع‌رسانی رویدادها، ثبت‌نام‌ها و اخبار مهم</p>
+  <p>گزیده خودکار اخبار فناوری، نرم‌افزار و هوش مصنوعی از منابع ایرانی و بین‌المللی</p>
  </div>
- <div class="info-grid">
-  <div class="info-card">
-   <h3>🎓 اطلاعیه‌های دانشگاهی</h3>
-   <p>اخبار انتخاب واحد، ثبت‌نام، مهلت‌ها و اطلاعیه‌های آموزشی در این قسمت منتشر خواهند شد.</p>
-   <div class="notice"><strong>بخش اطلاع‌رسانی</strong>منتظر انتشار اطلاعیه‌های تأییدشده باشید.</div>
-  </div>
-  <div class="info-card">
-   <h3>📢 اخبار و فرصت‌ها</h3>
-   <p>اطلاع‌رسانی درباره فرصت‌های ثبت‌نام، خدمات جدید و اخبار مجموعه GIGANET.</p>
-   <div class="notice"><strong>به‌روزرسانی اخبار</strong>اطلاعات این قسمت در نسخه فعلی نمونه است و هنوز پنل انتشار ندارد.</div>
-  </div>
+ <div class="news-toolbar">
+  <span id="newsStatus" role="status" aria-live="polite">در حال دریافت تازه‌ترین خبرها...</span>
+  <button class="icon-btn" id="refreshNews" type="button">↻ تازه‌سازی</button>
  </div>
+ <div class="news-grid" id="newsList">
+  <div class="news-empty">در حال بارگذاری خبرها...</div>
+ </div>
+ <p class="news-footnote">عنوان و خلاصه خبرها به‌همراه نام منبع نمایش داده می‌شود؛ برای رعایت سادگی، لینک متن اصلی خبر در این بخش قرار نمی‌گیرد.</p>
 </section>
 
 <section class="section container" id="academy">
@@ -601,6 +608,70 @@ openDetail(item.id);
  search.addEventListener('keydown',event=>{
   if(event.key==='Escape')results.classList.remove('show');
  });
+
+
+ // Automated technology news
+ const newsList=document.getElementById('newsList');
+ const newsStatus=document.getElementById('newsStatus');
+ const refreshNews=document.getElementById('refreshNews');
+ function formatNewsDate(value){
+  const date=new Date(value);
+  if(Number.isNaN(date.getTime()))return 'تاریخ نامشخص';
+  return new Intl.DateTimeFormat('fa-IR',{year:'numeric',month:'short',day:'numeric'}).format(date);
+ }
+ function showNewsMessage(message){
+  newsList.innerHTML='';
+  const box=document.createElement('div');
+  box.className='news-empty';
+  box.textContent=message;
+  newsList.appendChild(box);
+ }
+ async function loadGiganetNews(){
+  newsStatus.textContent='در حال دریافت خبرهای تازه...';
+  refreshNews.disabled=true;
+  try{
+   const response=await fetch('./news-data.json?updated='+Date.now(),{cache:'no-store'});
+   if(!response.ok)throw new Error('HTTP '+response.status);
+   const data=await response.json();
+   const items=Array.isArray(data.items)?data.items:[];
+   const sorted=items.filter(item=>item&&item.title&&item.source)
+    .sort((a,b)=>new Date(b.published||0)-new Date(a.published||0));
+   const selected=sorted.slice(0,12);
+   newsList.innerHTML='';
+   if(!selected.length){showNewsMessage('در حال حاضر خبری برای نمایش وجود ندارد.');}
+   selected.forEach(item=>{
+    const article=document.createElement('article');
+    article.className='news-card';
+    const title=document.createElement('h3');
+    title.textContent=item.title;
+    article.appendChild(title);
+    if(item.summary){
+     const summary=document.createElement('p');
+     summary.textContent=item.summary;
+     article.appendChild(summary);
+    }
+    const meta=document.createElement('div');
+    meta.className='news-meta';
+    const source=document.createElement('span');
+    source.textContent='منبع: '+item.source;
+    const date=document.createElement('time');
+    date.textContent=formatNewsDate(item.published);
+    if(item.published)date.dateTime=item.published;
+    meta.append(source,date);
+    article.appendChild(meta);
+    newsList.appendChild(article);
+   });
+   const updated=data.updatedAt?formatNewsDate(data.updatedAt):'نامشخص';
+   newsStatus.textContent=selected.length+' خبر | آخرین به‌روزرسانی داده‌ها: '+updated;
+  }catch(error){
+   showNewsMessage('دریافت خبرها ممکن نشد. اتصال اینترنت را بررسی کنید و دوباره تازه‌سازی را بزنید.');
+   newsStatus.textContent='خطا در دریافت خبرها';
+  }finally{
+   refreshNews.disabled=false;
+  }
+ }
+ refreshNews.addEventListener('click',loadGiganetNews);
+ loadGiganetNews();
 
  // Back to top
  window.addEventListener('scroll',()=>{
