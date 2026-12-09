@@ -188,6 +188,40 @@ def parse_published(value):
         return value.strip()
 
 
+def translate_to_persian(value):
+    value = clean_text(value)
+
+    if not value:
+        return ""
+
+    query = urllib.parse.urlencode({
+        "client": "gtx",
+        "sl": "auto",
+        "tl": "fa",
+        "dt": "t",
+        "q": value
+    })
+
+    request = urllib.request.Request(
+        "https://translate.googleapis.com/translate_a/single?" + query,
+        headers={"User-Agent": USER_AGENT}
+    )
+
+    with urllib.request.urlopen(
+        request,
+        timeout=REQUEST_TIMEOUT
+    ) as response:
+        payload = json.loads(response.read().decode("utf-8"))
+
+    translated = "".join(
+        part[0]
+        for part in payload[0]
+        if part and part[0]
+    )
+
+    return clean_text(translated)
+
+
 def infer_category(title, summary, default_category):
     text = f"{title} {summary}".casefold()
 
@@ -354,16 +388,38 @@ def main():
                     )
                 )
 
+                language = source.get(
+                    "language",
+                    "unknown"
+                )
+
+                translated_title = title
+                translated_summary = summary
+                translation_status = "original"
+
+                if language == "en":
+                    try:
+                        translated_title = translate_to_persian(title)
+                        translated_summary = translate_to_persian(summary)
+                        translation_status = "translated"
+                    except Exception as translation_error:
+                        print(
+                            f"TRANSLATION ERROR: {source_name} — {translation_error}"
+                        )
+                        translated_title = title
+                        translated_summary = summary
+                        translation_status = "fallback"
+
                 item = {
                     "id": item_id,
                     "title": title,
                     "summary": summary,
+                    "translated_title": translated_title,
+                    "translated_summary": translated_summary,
+                    "translation_status": translation_status,
                     "source": source_name,
                     "category": category,
-                    "language": source.get(
-                        "language",
-                        "unknown"
-                    ),
+                    "language": language,
                     "published": parse_published(
                         published_raw
                     )
