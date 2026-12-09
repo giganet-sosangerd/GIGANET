@@ -66,7 +66,7 @@ let allItems=[],activeCategory='all';
 const labels={ai:'هوش مصنوعی',software:'نرم‌افزار',hardware:'سخت‌افزار',education:'آموزش',technology:'فناوری'};
 function dateText(v){const d=new Date(v);return Number.isNaN(d.getTime())?'تاریخ نامشخص':new Intl.DateTimeFormat('fa-IR',{year:'numeric',month:'short',day:'numeric'}).format(d)}
 function render(){
- const items=allItems.filter(x=>activeCategory==='all'||x.category===activeCategory);
+ const items=allItems.filter(x=>(activeCategory==='all'||x.category===activeCategory));
  list.innerHTML='';
  if(!items.length){const e=document.createElement('div');e.className='empty';e.textContent='برای این دسته‌بندی هنوز خبری ثبت نشده است.';list.appendChild(e);return}
  items.forEach(item=>{
@@ -84,8 +84,16 @@ async function load(){
  refresh.disabled=true;status.textContent='در حال دریافت خبرهای تازه...';
  try{
   const res=await fetch('./news-data.json?v='+Date.now(),{cache:'no-store'});if(!res.ok)throw new Error('HTTP '+res.status);
-  const data=await res.json();allItems=(Array.isArray(data.items)?data.items:[]).filter(x=>x&&x.title&&x.source).sort((a,b)=>new Date(b.published||0)-new Date(a.published||0));
-  render();status.textContent=allItems.length+' خبر | به‌روزرسانی: '+dateText(data.updatedAt);
+  const data=await res.json();
+  const rawItems=Array.isArray(data.items)?data.items:[];
+  const isReady=x=>x&&x.source&&(
+   x.language!=='en' ||
+   (x.translation_status==='translated'&&x.translated_title&&x.translated_summary)
+  );
+  allItems=rawItems.filter(isReady).sort((a,b)=>new Date(b.published||0)-new Date(a.published||0));
+  const waiting=rawItems.filter(x=>x&&x.language==='en'&&!isReady(x)).length;
+  render();
+  status.textContent=allItems.length+' خبر منتشرشده'+(waiting?' | '+waiting+' خبر در صف ترجمه':'')+' | به‌روزرسانی: '+dateText(data.updatedAt);
  }catch(e){list.innerHTML='<div class="empty">دریافت خبرها ممکن نشد. اتصال اینترنت را بررسی و دوباره تلاش کنید.</div>';status.textContent='خطا در دریافت خبرها'}
  finally{refresh.disabled=false}
 }
