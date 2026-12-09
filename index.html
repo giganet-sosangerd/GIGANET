@@ -219,7 +219,7 @@ footer strong{color:var(--accent)}
   <nav class="nav-links" id="navLinks">
    <a href="#home">صفحه اصلی</a>
    <a href="#services">هفت محور اصلی</a>
-   <a href="#news">اخبار و اطلاعیه‌ها</a>
+   <a href="news.html">اخبار و اطلاعیه‌ها</a>
    <a href="#academy">آموزش و ترفند</a>
    <a href="#contact">ارتباط با ما</a>
   </nav>
@@ -331,7 +331,7 @@ footer strong{color:var(--accent)}
    <li>اطلاع‌رسانی اخبار و مهلت‌های دانشگاهی</li>
    <li>آماده‌سازی و تنظیم فایل‌های دانشگاهی</li>
   </ul>
-  <a class="btn" href="#news">مشاهده اطلاعیه‌ها</a>
+  <a class="btn" href="news.html">مشاهده اطلاعیه‌ها</a>
  </div>
 
  <div class="detail-panel" id="detail-3">
@@ -403,16 +403,14 @@ footer strong{color:var(--accent)}
 <section class="section container" id="news">
  <div class="section-head">
   <h2>اخبار و اطلاعیه‌ها</h2>
-  <p>گزیده خودکار اخبار فناوری، نرم‌افزار و هوش مصنوعی از منابع ایرانی و بین‌المللی</p>
+  <p>تازه‌ترین اخبار فناوری، هوش مصنوعی و نرم‌افزار از منابع معتبر ایرانی و بین‌المللی</p>
  </div>
- <div class="news-toolbar">
-  <span id="newsStatus" role="status" aria-live="polite">در حال دریافت تازه‌ترین خبرها...</span>
-  <button class="icon-btn" id="refreshNews" type="button">↻ تازه‌سازی</button>
+ <div class="info-card" style="text-align:center">
+  <div class="card-icon">🌐</div>
+  <h3>دنیای فناوری همیشه در جریان است</h3>
+  <p>خبرهای روز با عنوان و خلاصه فارسی، دسته‌بندی موضوعی و ذکر منبع اصلی در صفحه اختصاصی اخبار GIGANET منتشر می‌شوند.</p>
+  <a class="btn" href="news.html">ورود به اخبار و اطلاعیه‌ها ←</a>
  </div>
- <div class="news-grid" id="newsList">
-  <div class="news-empty">در حال بارگذاری خبرها...</div>
- </div>
- <p class="news-footnote">عنوان و خلاصه خبرها به‌همراه نام منبع نمایش داده می‌شود؛ برای رعایت سادگی، لینک متن اصلی خبر در این بخش قرار نمی‌گیرد.</p>
 </section>
 
 <section class="section container" id="academy">
@@ -540,7 +538,7 @@ footer strong{color:var(--accent)}
   {name:'خدمات اینترنتی',category:'خدمات دیجیتال',id:1,words:'اینترنت ثبت درخواست'},
   {name:'امور دانشجویی',category:'ثبت‌نام و امور دانشجویی',id:2,words:'دانشگاه دانشجو'},
   {name:'انتخاب واحد',category:'ثبت‌نام و امور دانشجویی',id:2,words:'پیام نور انتخاب واحد'},
-  {name:'اخبار دانشگاهی',category:'ثبت‌نام و امور دانشجویی',id:2,words:'اطلاعیه دانشگاه خبر'},
+  {name:'اخبار و اطلاعیه‌ها',category:'اخبار فناوری و دانشگاهی',id:8,words:'اطلاعیه دانشگاه خبر فناوری هوش مصنوعی'},
   {name:'خدمات کارتخوان',category:'کارتخوان و پرداخت',id:3,words:'پوز کارتخوان دستگاه'},
   {name:'انتقال مالکیت کارتخوان',category:'کارتخوان و پرداخت',id:3,words:'مالکیت انتقال'},
   {name:'باطری و شارژر کارتخوان',category:'کارتخوان و پرداخت',id:3,words:'باتری باطری شارژر'},
@@ -583,6 +581,7 @@ footer strong{color:var(--accent)}
     category.textContent=item.category;
     button.append(title,category);
     button.addEventListener('click',()=>{
+     if(item.id===8){window.location.href='news.html';return;}
      if(item.id===1){
  window.location.href='digital-services.html';
  return;
