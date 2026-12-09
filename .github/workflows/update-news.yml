@@ -2,6 +2,13 @@
 name: GIGANET News
 
 on:
+  push:
+    branches:
+      - test-site
+    paths:
+      - "scripts/update-news.py"
+      - "news-sources.json"
+      - ".github/workflows/update-news.yml"
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
