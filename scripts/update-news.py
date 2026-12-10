@@ -17,7 +17,7 @@ SOURCES_FILE = ROOT / "news-sources.json"
 DATA_FILE = ROOT / "news-data.json"
 
 MAX_ITEMS = 100
-MAX_TRANSLATIONS_PER_RUN = 15
+MAX_TRANSLATIONS_PER_RUN = 5
 REQUEST_TIMEOUT = 25
 USER_AGENT = "GIGANET-NewsBot/2.0"
 
@@ -196,6 +196,7 @@ def translate_to_persian(value):
     if not value:
         return ""
 
+    # Primary provider: Google Translate's public web endpoint.
     query = urllib.parse.urlencode({
         "client": "gtx",
         "sl": "auto",
@@ -203,23 +204,21 @@ def translate_to_persian(value):
         "dt": "t",
         "q": value
     })
-
     url = "https://translate.googleapis.com/translate_a/single?" + query
+    google_error = None
 
-    # Slow down requests and retry temporary rate limits.
-    for attempt in range(5):
+    for attempt in range(2):
         try:
-            time.sleep(2)
-
+            time.sleep(3)
             request = urllib.request.Request(
                 url,
-                headers={"User-Agent": USER_AGENT}
+                headers={
+                    "User-Agent": USER_AGENT,
+                    "Accept": "application/json,text/plain,*/*",
+                    "Referer": "https://translate.google.com/",
+                }
             )
-
-            with urllib.request.urlopen(
-                request,
-                timeout=REQUEST_TIMEOUT
-            ) as response:
+            with urllib.request.urlopen(request, timeout=REQUEST_TIMEOUT) as response:
                 payload = json.loads(response.read().decode("utf-8"))
 
             translated = "".join(
@@ -227,24 +226,54 @@ def translate_to_persian(value):
                 for part in payload[0]
                 if part and part[0]
             )
+            translated = clean_text(translated)
+            if translated:
+                return translated
 
-            return clean_text(translated)
+            raise ValueError("Google Translate returned an empty result")
 
-        except urllib.error.HTTPError as error:
-            if error.code != 429 and error.code < 500:
-                raise
+        except Exception as error:
+            google_error = error
+            if attempt == 0:
+                time.sleep(8)
 
-            if attempt == 4:
-                raise
+    # Fallback provider: MyMemory's public translation endpoint.
+    # No API key is required; daily limits may apply.
+    try:
+        fallback_query = urllib.parse.urlencode({
+            "q": value,
+            "langpair": "en|fa",
+        })
+        fallback_url = "https://api.mymemory.translated.net/get?" + fallback_query
+        request = urllib.request.Request(
+            fallback_url,
+            headers={"User-Agent": USER_AGENT, "Accept": "application/json"}
+        )
+        with urllib.request.urlopen(request, timeout=REQUEST_TIMEOUT) as response:
+            payload = json.loads(response.read().decode("utf-8"))
 
-            wait_seconds = 10 * (attempt + 1)
-            print(
-                f"Translation temporarily limited (HTTP {error.code}); "
-                f"retrying in {wait_seconds}s"
+        if payload.get("responseStatus") != 200:
+            raise ValueError(
+                "MyMemory response status: "
+                + str(payload.get("responseStatus"))
             )
-            time.sleep(wait_seconds)
 
-    return value
+        translated = clean_text(
+            payload.get("responseData", {}).get("translatedText", "")
+        )
+        if not translated:
+            raise ValueError("MyMemory returned an empty result")
+
+        print("Translation completed with MyMemory fallback.")
+        return translated
+
+    except Exception as fallback_error:
+        raise RuntimeError(
+            "Google Translate failed: "
+            + str(google_error)
+            + "; MyMemory fallback failed: "
+            + str(fallback_error)
+        )
 
 def infer_category(title, summary, default_category):
     text = f"{title} {summary}".casefold()
