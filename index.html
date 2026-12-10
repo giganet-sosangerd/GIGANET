@@ -405,11 +405,16 @@ footer strong{color:var(--accent)}
   <h2>اخبار و اطلاعیه‌ها</h2>
   <p>تازه‌ترین اخبار فناوری، هوش مصنوعی و نرم‌افزار از منابع معتبر ایرانی و بین‌المللی</p>
  </div>
- <div class="info-card" style="text-align:center">
-  <div class="card-icon">🌐</div>
-  <h3>دنیای فناوری همیشه در جریان است</h3>
-  <p>خبرهای روز با عنوان و خلاصه فارسی، دسته‌بندی موضوعی و ذکر منبع اصلی در صفحه اختصاصی اخبار GIGANET منتشر می‌شوند.</p>
-  <a class="btn" href="news.html">ورود به اخبار و اطلاعیه‌ها ←</a>
+ <div class="news-toolbar">
+  <span id="newsStatus" role="status" aria-live="polite">در حال دریافت خبرهای تازه...</span>
+  <button class="icon-btn" id="refreshNews" type="button">↻ تازه‌سازی</button>
+ </div>
+ <div class="news-grid" id="newsList">
+  <div class="news-empty">در حال بارگذاری خبرها...</div>
+ </div>
+ <p class="news-footnote">خبرهای بین‌المللی فقط پس از ترجمه موفق به فارسی نمایش داده می‌شوند. نام منبع اصلی هر خبر درج می‌شود.</p>
+ <div style="text-align:center;margin-top:20px">
+  <a class="btn" href="news.html">مشاهده همه اخبار و اطلاعیه‌ها ←</a>
  </div>
 </section>
 
@@ -633,20 +638,26 @@ openDetail(item.id);
    if(!response.ok)throw new Error('HTTP '+response.status);
    const data=await response.json();
    const items=Array.isArray(data.items)?data.items:[];
-   const sorted=items.filter(item=>item&&item.title&&item.source)
+   const isReady=item=>item&&item.source&&(
+    (item.language==='fa'&&item.title) ||
+    (item.language==='en'&&item.translation_status==='translated'&&item.translated_title&&item.translated_summary)
+   );
+   const sorted=items.filter(isReady)
     .sort((a,b)=>new Date(b.published||0)-new Date(a.published||0));
-   const selected=sorted.slice(0,12);
+   const waiting=items.filter(item=>item&&item.language==='en'&&!isReady(item)).length;
+   const selected=sorted.slice(0,6);
    newsList.innerHTML='';
    if(!selected.length){showNewsMessage('در حال حاضر خبری برای نمایش وجود ندارد.');}
    selected.forEach(item=>{
     const article=document.createElement('article');
     article.className='news-card';
     const title=document.createElement('h3');
-    title.textContent=item.title;
+    title.textContent=item.language==='en'?item.translated_title:item.title;
     article.appendChild(title);
-    if(item.summary){
+    const summaryText=item.language==='en'?item.translated_summary:item.summary;
+    if(summaryText){
      const summary=document.createElement('p');
-     summary.textContent=item.summary;
+     summary.textContent=summaryText;
      article.appendChild(summary);
     }
     const meta=document.createElement('div');
@@ -661,7 +672,7 @@ openDetail(item.id);
     newsList.appendChild(article);
    });
    const updated=data.updatedAt?formatNewsDate(data.updatedAt):'نامشخص';
-   newsStatus.textContent=selected.length+' خبر | آخرین به‌روزرسانی داده‌ها: '+updated;
+   newsStatus.textContent=selected.length+' خبر فارسی و ترجمه‌شده'+(waiting?' | '+waiting+' خبر خارجی در صف ترجمه':'')+' | آخرین به‌روزرسانی: '+updated;
   }catch(error){
    showNewsMessage('دریافت خبرها ممکن نشد. اتصال اینترنت را بررسی کنید و دوباره تازه‌سازی را بزنید.');
    newsStatus.textContent='خطا در دریافت خبرها';
