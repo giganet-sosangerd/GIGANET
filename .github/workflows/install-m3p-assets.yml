@@ -1,0 +1,40 @@
+name: Install GIGANET M3P Gallery Assets
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  install-assets:
+    if: github.ref == 'refs/heads/test-site'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout test branch
+        uses: actions/checkout@v4
+        with:
+          ref: test-site
+          fetch-depth: 0
+
+      - name: Install gallery images
+        run: |
+          set -e
+          test -f GIGANET-M3P-Gallery-Assets.zip
+          unzip -o GIGANET-M3P-Gallery-Assets.zip -d .
+          test -f assets/m3p/m3p-front.jpg
+          test -f assets/m3p/m3p-side-left.jpg
+          test -f assets/m3p/m3p-side-right.jpg
+          test -f assets/m3p/m3p-battery-compartment.jpg
+          test -f assets/m3p/m3p-battery-installed.jpg
+          test -f assets/m3p/m3p-battery-removed.jpg
+          rm GIGANET-M3P-Gallery-Assets.zip
+
+      - name: Commit installed assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/m3p
+          git add -u GIGANET-M3P-Gallery-Assets.zip
+          git commit -m "Add GIGANET M3P product gallery images"
+          git push origin test-site
