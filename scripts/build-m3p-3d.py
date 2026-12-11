@@ -48,6 +48,9 @@ def replace_side_badge(filename):
 replace_front_badge()
 replace_side_badge("m3p-side-left.jpg")
 replace_side_badge("m3p-side-right.jpg")
+replace_side_badge("m3p-battery-compartment.jpg")
+replace_side_badge("m3p-battery-installed.jpg")
+replace_side_badge("m3p-battery-removed.jpg")
 
 def remove_connected_white_background(image):
     rgba = image.convert("RGBA")
