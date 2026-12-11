@@ -31,6 +31,15 @@ h1{font-size:clamp(27px,5vw,42px);line-height:1.5;color:#35d9ff;margin:10px 0}
 .card p,.card li{font-size:13px;color:#c0cde0}
 .card ul{padding-right:19px;margin-top:8px}
 .card li{margin:4px 0}
+.product-thumb{display:block;width:100%;height:190px;object-fit:contain;background:#0a1423;border:1px solid #263d59;border-radius:12px;margin-bottom:13px;padding:10px}
+.product-tag{display:inline-block;background:#12354a;color:#8beaff;border:1px solid #28617b;border-radius:20px;padding:3px 10px;font-size:11px;margin-bottom:8px}
+.docs-panel{background:linear-gradient(135deg,#10243b,#111c2e);border:1px solid #2d5874;border-radius:17px;padding:23px;margin:28px 0}
+.docs-panel h2{color:#35d9ff;font-size:21px;margin-bottom:8px}
+.docs-panel p{color:#c0cde0;font-size:13px}
+.docs-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:16px 0}
+.docs-item{background:#0c1728;border:1px solid #263750;border-radius:11px;padding:12px;color:#e5f3ff;font-size:13px}
+.docs-item strong{color:#8beaff;display:block;margin-bottom:3px}
+.docs-warning{border-right:3px solid #f0b95b;background:#2a2418;color:#f8e7c5;border-radius:8px;padding:11px 13px;font-size:12px;margin-top:13px}
 .brand-panel{background:linear-gradient(135deg,#10243b,#111c2e);border:1px solid #2d5874;border-radius:17px;padding:24px;margin:22px 0}
 .brand-panel h2{color:#35d9ff;font-size:20px;margin-bottom:10px}
 .brand-panel p{color:#d6e6f7;font-size:14px}
@@ -79,15 +88,32 @@ footer strong{color:#35d9ff}
 <section class="grid">
 <article class="card"><div class="icon">📟</div><h2>مدل ۱</h2><p>بدون نیاز به رول کاغذ؛ ارسال پیامک پس از انجام تراکنش.</p></article>
 <article class="card"><div class="icon">📟</div><h2>مدل AF75</h2><p>برای دریافت مشخصات فنی، موجودی و شرایط سفارش استعلام بگیرید.</p></article>
-<article class="card"><div class="icon">📟</div><h2>TOPWISE M3P</h2><p>کارتخوان سیار با نمایشگر لمسی، چاپگر داخلی و ارتباطات 2G/4G. مشاهده تصاویر و مشخصات فنی رسمی.</p><a class="btn" style="margin-top:12px" href="product-m3p.html">مشاهده صفحه اختصاصی M3P ←</a></article>
+<article class="card m3p-card"><img class="product-thumb" src="assets/m3p/m3p-front.jpg" alt="نمای روبه‌روی کارتخوان TOPWISE M3P"><div class="product-tag">معرفی تخصصی محصول</div><h2>TOPWISE M3P</h2><p>کارتخوان سیار با نمایشگر لمسی ۲.۸ اینچی، چاپگر حرارتی داخلی و پشتیبانی از ارتباطات 2G/4G بر اساس نسخه دستگاه.</p><ul><li>صفحه‌نمایش لمسی TFT</li><li>چاپگر داخلی با سرعت ۷۰ میلی‌متر بر ثانیه</li><li>پشتیبانی از کارت هوشمند و NFC</li></ul><a class="btn" style="margin-top:12px" href="product-m3p.html">مشاهده تصاویر و مشخصات M3P ←</a></article>
 <article class="card"><div class="icon">📟</div><h2>مدل ۴</h2><p>مشخصات و شرایط ارائه هنگام استعلام سفارش اعلام می‌شود.</p></article>
 <article class="card"><div class="icon">📟</div><h2>مدل ۵</h2><p>مشخصات و شرایط ارائه هنگام استعلام سفارش اعلام می‌شود.</p></article>
+</section>
+<section class="docs-panel" id="documents">
+<h2>مدارک و شرایط اولیه دریافت کارتخوان</h2>
+<p>برای اینکه پیش از مراجعه آمادگی داشته باشید، مدارک زیر را به‌عنوان فهرست اولیه در نظر بگیرید:</p>
+<div class="docs-list">
+<div class="docs-item"><strong>۱. مدارک هویتی</strong>کارت ملی و شناسنامه متقاضی</div>
+<div class="docs-item"><strong>۲. حساب بانکی اصلی</strong>کارت بانکی مربوط به حساب اصلی</div>
+<div class="docs-item"><strong>۳. حساب بانکی پشتیبان</strong>کارت بانکی دوم برای حساب پشتیبان</div>
+<div class="docs-item"><strong>۴. شماره تلفن همراه</strong>شماره‌ای که به نام شخص متقاضی باشد</div>
+</div>
+<div class="docs-warning">توجه: این فهرست اولیه است و مدارک نهایی، شرایط حساب‌ها و الزامات ثبت‌نام باید پیش از ارائه درخواست با ضوابط روز شرکت ارائه‌دهنده تطبیق داده شود. لطفاً تصاویر مدارک هویتی و کارت‌های بانکی را در این صفحه بارگذاری نکنید.</div>
 </section>
 <section class="contact" id="contact">
 <h2>مشاوره و ثبت سفارش کارتخوان</h2>
 <p>دحیماوی: <strong>09398156811</strong></p>
-<p>برای مشاوره و ثبت درخواست، مستقیماً پیام دهید.</p>
-<a class="btn" href="https://wa.me/989398156811">ارتباط در واتساپ</a>
+<p>نیسی: <strong>09028616359</strong></p>
+<p>برای مشاوره و ثبت درخواست، با مسئولان مجموعه در ارتباط باشید.</p>
+<div class="hero-actions">
+<a class="btn" href="tel:09398156811">تماس با دحیماوی</a>
+<a class="btn secondary" href="https://wa.me/989398156811">واتساپ دحیماوی</a>
+<a class="btn" href="tel:09028616359">تماس با نیسی</a>
+<a class="btn secondary" href="https://wa.me/989028616359">واتساپ نیسی</a>
+</div>
 <p class="small">GIGANET — سوسنگرد، روبروی دانشگاه آزاد اسلامی</p>
 </section>
 </main>
