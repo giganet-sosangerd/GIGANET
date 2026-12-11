@@ -100,7 +100,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;text-align:center;color:v
 .m3d-wrap model-viewer{display:block;width:100%;height:clamp(390px,65vw,570px);background:radial-gradient(ellipse at center,#193b55,#071827 76%);border:1px solid #31536c;border-radius:16px;--poster-color:transparent}
 .m3d-poster{height:100%;display:grid;place-items:center;color:#bdeefa;font:700 13px Vazirmatn,Tahoma}
 </style>
-<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer/dist/model-viewer.min.js"></script>
+
 </head>
 <body>
 <header><div class="wrap nav"><a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M29.5 11.5A13 13 0 1 0 32 23h-11v-6h18v4c0 10-8 17-18 17A18 18 0 1 1 34 9.5z" fill="#35d9ef"/><path d="M22 20h15" stroke="#4ce0c2" stroke-width="3" stroke-linecap="round"/></svg></span><span>GIGANET<small>PAYMENT TECHNOLOGY · فناوری پرداخت</small></span></a><a class="back" href="pos-services.html">بازگشت به کارتخوان‌ها ←</a></div></header>
@@ -117,49 +117,8 @@ footer{border-top:1px solid var(--line);padding:25px 0;text-align:center;color:v
 <div class="hero-visual"><img src="assets/m3p/m3p-front.jpg" alt="کارتخوان TOPWISE M3P" loading="eager"></div>
 </div></section>
 <section class="block" id="gallery"><div class="wrap">
-<div class="head"><div class="eyebrow">INTERACTIVE PRODUCT GALLERY</div><h2>نمای چندزاویه‌ای M3P</h2><div class="fa">با لمس و کشیدن انگشت، زوایای دستگاه را ببینید</div><p>شش تصویر واقعی از دستگاه ارسالی GIGANET؛ برای جابه‌جایی بین نماها، تصویر را به چپ یا راست بکشید یا از کلیدها استفاده کنید.</p></div>
-<div class="m3d-wrap">
- <div class="m3d-label">GIGANET PHOTO-BASED 3D MODEL · مدل سه‌بعدی مبتنی بر تصاویر واقعی</div>
- <model-viewer id="m3pModel3D" src="assets/m3p/m3p-photo-based-3d.glb"
-   alt="مدل سه‌بعدی بازسازی‌شده از تصاویر واقعی کارتخوان TOPWISE M3P"
-   camera-controls auto-rotate auto-rotate-delay="1800" rotation-per-second="18deg"
-   shadow-intensity="1" exposure="1.08" environment-image="neutral"
-   camera-orbit="0deg 75deg 2.8m" min-camera-orbit="auto auto 1.7m" max-camera-orbit="auto auto 4m"
-   interaction-prompt="auto" loading="eager">
-   <div slot="poster" class="m3d-poster">در حال بارگذاری مدل سه‌بعدی GIGANET…</div>
- </model-viewer>
- <div class="m3d-controls" aria-label="کنترل‌های مدل سه‌بعدی">
-  <button type="button" id="m3pAutoRotate" aria-pressed="true">Ⅱ توقف چرخش</button>
-  <button type="button" id="m3pResetView">↺ بازنشانی زاویه</button>
-  <a class="btn ghost" href="assets/m3p/m3p-photo-based-3d.glb" download>دریافت فایل سه‌بعدی GLB</a>
- </div>
- <div class="m3d-hint">با لمس یا ماوس دستگاه را در همه جهت‌ها بچرخانید؛ برای بزرگ‌نمایی دو انگشت یا اسکرول ماوس را به‌کار ببرید.</div>
-</div>
-<p class="note">این فایل سه‌بعدی با استفاده از تصاویر واقعی جلو و دو نمای کناری دستگاه بازسازی شده است. برای نمایش حجم و چرخش، بدنه سه‌بعدی ترکیبی و بافت‌های تصویری به‌کار رفته‌اند؛ بنابراین جزئیات پنهان و ابعاد هندسی آن اسکن مهندسی کارخانه نیستند. گالری پایین صفحه، مرجع جزئیات واقعی دستگاه و باتری است.</p>
-<div class="viewer" id="m3pViewer" aria-label="گالری چندزاویه‌ای کارتخوان M3P">
-  <div class="viewer-stage" id="m3pStage">
-    <img class="viewer-frame active" src="assets/m3p/m3p-front.jpg" alt="نمای اصلی کارتخوان M3P" draggable="false">
-    <img class="viewer-frame" src="assets/m3p/m3p-side-left.jpg" alt="نمای جانبی اول کارتخوان M3P" draggable="false" loading="lazy">
-    <img class="viewer-frame" src="assets/m3p/m3p-side-right.jpg" alt="نمای جانبی دوم کارتخوان M3P" draggable="false" loading="lazy">
-    <img class="viewer-frame" src="assets/m3p/m3p-battery-compartment.jpg" alt="محفظه باتری کارتخوان M3P" draggable="false" loading="lazy">
-    <img class="viewer-frame" src="assets/m3p/m3p-battery-installed.jpg" alt="باتری نصب‌شده در کارتخوان M3P" draggable="false" loading="lazy">
-    <img class="viewer-frame" src="assets/m3p/m3p-battery-removed.jpg" alt="باتری جداشده از کارتخوان M3P" draggable="false" loading="lazy">
-    <button class="viewer-arrow prev" type="button" aria-label="نمای قبلی">‹</button>
-    <button class="viewer-arrow next" type="button" aria-label="نمای بعدی">›</button>
-    <span class="viewer-count" id="m3pCount">۱ / ۶</span>
-  </div>
-  <div class="viewer-caption" id="m3pCaption">نمای اصلی دستگاه</div>
-  <div class="viewer-thumbs" id="m3pThumbs">
-    <button class="viewer-thumb active" type="button" aria-label="نمای اصلی"><img src="assets/m3p/m3p-front.jpg" alt=""></button>
-    <button class="viewer-thumb" type="button" aria-label="نمای جانبی اول"><img src="assets/m3p/m3p-side-left.jpg" alt=""></button>
-    <button class="viewer-thumb" type="button" aria-label="نمای جانبی دوم"><img src="assets/m3p/m3p-side-right.jpg" alt=""></button>
-    <button class="viewer-thumb" type="button" aria-label="محفظه باتری"><img src="assets/m3p/m3p-battery-compartment.jpg" alt=""></button>
-    <button class="viewer-thumb" type="button" aria-label="باتری نصب‌شده"><img src="assets/m3p/m3p-battery-installed.jpg" alt=""></button>
-    <button class="viewer-thumb" type="button" aria-label="باتری جداشده"><img src="assets/m3p/m3p-battery-removed.jpg" alt=""></button>
-  </div>
-  <div class="viewer-hint">برای مشاهده زاویه بعدی، تصویر را به چپ یا راست بکشید ↔</div>
-</div>
-<p class="note">این گالری از تصاویر واقعی دستگاه ساخته شده و نمایش آن چندزاویه‌ای است، نه چرخش پیوسته ۳۶۰ درجه. در مرحله بعد می‌توان با تصویربرداری تکمیلی یا مدل سه‌بعدی تأییدشده، چرخش کامل را اضافه کرد.</p>
+<div class="head"><div class="eyebrow">REAL PRODUCT PHOTO GALLERY</div><h2>گالری تصاویر واقعی M3P</h2><div class="fa">شش نمای واقعی از دستگاه و محفظه باتری</div><p>تصاویر واقعی دستگاه ارسالی GIGANET؛ برای مشاهده نماهای مختلف، تصویر را به چپ یا راست بکشید یا از کلیدها استفاده کنید.</p></div>
+
 </div></section>
 <section class="block"><div class="wrap"><div class="head"><div class="eyebrow">KEY FEATURES</div><h2>ویژگی‌های کلیدی</h2><div class="fa">قابلیت‌های برجسته دستگاه</div></div>
 <div class="features">
