@@ -119,6 +119,30 @@ footer{border-top:1px solid var(--line);padding:25px 0;text-align:center;color:v
 <section class="block" id="gallery"><div class="wrap">
 <div class="head"><div class="eyebrow">REAL PRODUCT PHOTO GALLERY</div><h2>گالری تصاویر واقعی M3P</h2><div class="fa">شش نمای واقعی از دستگاه و محفظه باتری</div><p>تصاویر واقعی دستگاه ارسالی GIGANET؛ برای مشاهده نماهای مختلف، تصویر را به چپ یا راست بکشید یا از کلیدها استفاده کنید.</p></div>
 
+<div class="viewer" id="m3pViewer" aria-label="گالری چندزاویه‌ای کارتخوان M3P">
+  <div class="viewer-stage" id="m3pStage">
+    <img class="viewer-frame active" src="assets/m3p/m3p-front.jpg" alt="نمای اصلی کارتخوان M3P" draggable="false">
+    <img class="viewer-frame" src="assets/m3p/m3p-side-left.jpg" alt="نمای جانبی اول کارتخوان M3P" draggable="false" loading="lazy">
+    <img class="viewer-frame" src="assets/m3p/m3p-side-right.jpg" alt="نمای جانبی دوم کارتخوان M3P" draggable="false" loading="lazy">
+    <img class="viewer-frame" src="assets/m3p/m3p-battery-compartment.jpg" alt="محفظه باتری کارتخوان M3P" draggable="false" loading="lazy">
+    <img class="viewer-frame" src="assets/m3p/m3p-battery-installed.jpg" alt="باتری نصب‌شده در کارتخوان M3P" draggable="false" loading="lazy">
+    <img class="viewer-frame" src="assets/m3p/m3p-battery-removed.jpg" alt="باتری جداشده از کارتخوان M3P" draggable="false" loading="lazy">
+    <button class="viewer-arrow prev" type="button" aria-label="نمای قبلی">‹</button>
+    <button class="viewer-arrow next" type="button" aria-label="نمای بعدی">›</button>
+    <span class="viewer-count" id="m3pCount">۱ / ۶</span>
+  </div>
+  <div class="viewer-caption" id="m3pCaption">نمای اصلی دستگاه</div>
+  <div class="viewer-thumbs" id="m3pThumbs">
+    <button class="viewer-thumb active" type="button" aria-label="نمای اصلی"><img src="assets/m3p/m3p-front.jpg" alt=""></button>
+    <button class="viewer-thumb" type="button" aria-label="نمای جانبی اول"><img src="assets/m3p/m3p-side-left.jpg" alt=""></button>
+    <button class="viewer-thumb" type="button" aria-label="نمای جانبی دوم"><img src="assets/m3p/m3p-side-right.jpg" alt=""></button>
+    <button class="viewer-thumb" type="button" aria-label="محفظه باتری"><img src="assets/m3p/m3p-battery-compartment.jpg" alt=""></button>
+    <button class="viewer-thumb" type="button" aria-label="باتری نصب‌شده"><img src="assets/m3p/m3p-battery-installed.jpg" alt=""></button>
+    <button class="viewer-thumb" type="button" aria-label="باتری جداشده"><img src="assets/m3p/m3p-battery-removed.jpg" alt=""></button>
+  </div>
+  <div class="viewer-hint">برای مشاهده زاویه بعدی، تصویر را به چپ یا راست بکشید ↔</div>
+</div>
+<p class="note">این بخش از تصاویر واقعی دستگاه ساخته شده و نمایش آن چندزاویه‌ای است؛ چرخش پیوسته ۳۶۰ درجه در حال حاضر فعال نیست.</p>
 </div></section>
 <section class="block"><div class="wrap"><div class="head"><div class="eyebrow">KEY FEATURES</div><h2>ویژگی‌های کلیدی</h2><div class="fa">قابلیت‌های برجسته دستگاه</div></div>
 <div class="features">
@@ -175,25 +199,6 @@ footer{border-top:1px solid var(--line);padding:25px 0;text-align:center;color:v
 </main>
 <footer><div class="wrap"><b>GIGANET PAYMENT TECHNOLOGY</b><div>فناوری پرداخت و تجهیزات هوشمند</div><div>سوسنگرد، روبروی دانشگاه آزاد اسلامی</div><div>© 2026 GIGANET</div><a href="payment-technology.html">بازگشت به فناوری پرداخت</a></div></footer>
 
-<script>
-(function(){
- const model=document.getElementById('m3pModel3D');
- const auto=document.getElementById('m3pAutoRotate');
- const reset=document.getElementById('m3pResetView');
- if(!model)return;
- if(auto)auto.addEventListener('click',()=>{
-   model.autoRotate=!model.autoRotate;
-   auto.textContent=model.autoRotate?'Ⅱ توقف چرخش':'▶ چرخش خودکار';
-   auto.setAttribute('aria-pressed',String(model.autoRotate));
- });
- if(reset)reset.addEventListener('click',()=>{
-   model.cameraOrbit='0deg 75deg 2.8m';
-   model.fieldOfView='30deg';
-   model.autoRotate=true;
-   if(auto){auto.textContent='Ⅱ توقف چرخش';auto.setAttribute('aria-pressed','true');}
- });
-})();
-</script>
 <script>
 (function(){
  const stage=document.getElementById('m3pStage');
