@@ -96,7 +96,11 @@ footer{border-top:1px solid var(--line);padding:25px 0;text-align:center;color:v
 .m3d-stage:after{content:"";position:absolute;inset:12px;border:1px solid #5adff018;border-radius:14px;pointer-events:none}
 @media(max-width:560px){.m3d-controls button{padding:9px 11px}.m3d-zoom{width:100%;justify-content:center}}
 
+
+.m3d-wrap model-viewer{display:block;width:100%;height:clamp(390px,65vw,570px);background:radial-gradient(ellipse at center,#193b55,#071827 76%);border:1px solid #31536c;border-radius:16px;--poster-color:transparent}
+.m3d-poster{height:100%;display:grid;place-items:center;color:#bdeefa;font:700 13px Vazirmatn,Tahoma}
 </style>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer/dist/model-viewer.min.js"></script>
 </head>
 <body>
 <header><div class="wrap nav"><a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M29.5 11.5A13 13 0 1 0 32 23h-11v-6h18v4c0 10-8 17-18 17A18 18 0 1 1 34 9.5z" fill="#35d9ef"/><path d="M22 20h15" stroke="#4ce0c2" stroke-width="3" stroke-linecap="round"/></svg></span><span>GIGANET<small>PAYMENT TECHNOLOGY · فناوری پرداخت</small></span></a><a class="back" href="pos-services.html">بازگشت به کارتخوان‌ها ←</a></div></header>
@@ -115,36 +119,23 @@ footer{border-top:1px solid var(--line);padding:25px 0;text-align:center;color:v
 <section class="block" id="gallery"><div class="wrap">
 <div class="head"><div class="eyebrow">INTERACTIVE PRODUCT GALLERY</div><h2>نمای چندزاویه‌ای M3P</h2><div class="fa">با لمس و کشیدن انگشت، زوایای دستگاه را ببینید</div><p>شش تصویر واقعی از دستگاه ارسالی GIGANET؛ برای جابه‌جایی بین نماها، تصویر را به چپ یا راست بکشید یا از کلیدها استفاده کنید.</p></div>
 <div class="m3d-wrap">
- <div class="m3d-label">GIGANET 3D EXPERIENCE · نمای تعاملی سه‌بعدی</div>
- <div class="m3d-stage" id="m3dStage" aria-label="مدل سه‌بعدی مفهومی کارتخوان M3P">
-  <div class="m3d-shadow"></div>
-  <div class="m3d-device" id="m3dDevice">
-   <div class="m3d-face m3d-front">
-    <div class="m3d-screen"><b>GIGANET</b><span>PAYMENT TERMINAL</span><span>WELCOME</span></div>
-    <div class="m3d-slot"></div>
-    <div class="m3d-keypad">
-     <span class="m3d-key">1</span><span class="m3d-key">2</span><span class="m3d-key">3</span>
-     <span class="m3d-key">4</span><span class="m3d-key">5</span><span class="m3d-key">6</span>
-     <span class="m3d-key">7</span><span class="m3d-key">8</span><span class="m3d-key">9</span>
-     <span class="m3d-key">*</span><span class="m3d-key">0</span><span class="m3d-key">#</span>
-    </div><div class="m3d-functions"><i></i><i></i><i></i></div><div class="m3d-brand">TOPWISE · M3P</div>
-   </div>
-   <div class="m3d-face m3d-back"><div class="m3d-back-logo">GIGANET</div><div class="m3d-back-panel"></div><div class="m3d-back-label">TOPWISE M3P<br>BATTERY COMPARTMENT<br>PRODUCT VIEW</div></div>
-   <div class="m3d-face m3d-side m3d-left"><div class="m3d-side-detail"></div></div>
-   <div class="m3d-face m3d-side m3d-right"><div class="m3d-side-detail"></div></div>
-   <div class="m3d-face m3d-top"></div><div class="m3d-face m3d-bottom"></div>
-  </div>
- </div>
+ <div class="m3d-label">GIGANET PHOTO-BASED 3D MODEL · مدل سه‌بعدی مبتنی بر تصاویر واقعی</div>
+ <model-viewer id="m3pModel3D" src="assets/m3p/m3p-photo-based-3d.glb"
+   alt="مدل سه‌بعدی بازسازی‌شده از تصاویر واقعی کارتخوان TOPWISE M3P"
+   camera-controls auto-rotate auto-rotate-delay="1800" rotation-per-second="18deg"
+   shadow-intensity="1" exposure="1.08" environment-image="neutral"
+   camera-orbit="0deg 75deg 2.8m" min-camera-orbit="auto auto 1.7m" max-camera-orbit="auto auto 4m"
+   interaction-prompt="auto" loading="eager">
+   <div slot="poster" class="m3d-poster">در حال بارگذاری مدل سه‌بعدی GIGANET…</div>
+ </model-viewer>
  <div class="m3d-controls" aria-label="کنترل‌های مدل سه‌بعدی">
-  <button type="button" id="m3dAuto" aria-pressed="false">▶ چرخش خودکار</button>
-  <button type="button" id="m3dReset">↺ بازنشانی زاویه</button>
-  <button type="button" id="m3dZoomOut" aria-label="کوچک‌نمایی">−</button>
-  <label class="m3d-zoom">بزرگ‌نمایی <input id="m3dZoom" type="range" min="75" max="130" value="100" aria-label="میزان بزرگ‌نمایی"></label>
-  <button type="button" id="m3dZoomIn" aria-label="بزرگ‌نمایی">+</button>
+  <button type="button" id="m3pAutoRotate" aria-pressed="true">Ⅱ توقف چرخش</button>
+  <button type="button" id="m3pResetView">↺ بازنشانی زاویه</button>
+  <a class="btn ghost" href="assets/m3p/m3p-photo-based-3d.glb" download>دریافت فایل سه‌بعدی GLB</a>
  </div>
- <div class="m3d-hint">مدل را با انگشت یا ماوس در همه جهت‌ها بچرخانید؛ برای توقف یا شروع چرخش از دکمه کنترل استفاده کنید.</div>
+ <div class="m3d-hint">با لمس یا ماوس دستگاه را در همه جهت‌ها بچرخانید؛ برای بزرگ‌نمایی دو انگشت یا اسکرول ماوس را به‌کار ببرید.</div>
 </div>
-<p class="note">این مدل، بازسازی سه‌بعدی مفهومی برای نمایش تعاملی فرم کلی دستگاه است و جایگزین مدل مهندسی رسمی TOPWISE نیست. برای دیدن جزئیات واقعی بدنه، درگاه‌ها و باتری، گالری تصاویر واقعی پایین صفحه را ببینید.</p>
+<p class="note">این فایل سه‌بعدی با استفاده از تصاویر واقعی جلو و دو نمای کناری دستگاه بازسازی شده است. برای نمایش حجم و چرخش، بدنه سه‌بعدی ترکیبی و بافت‌های تصویری به‌کار رفته‌اند؛ بنابراین جزئیات پنهان و ابعاد هندسی آن اسکن مهندسی کارخانه نیستند. گالری پایین صفحه، مرجع جزئیات واقعی دستگاه و باتری است.</p>
 <div class="viewer" id="m3pViewer" aria-label="گالری چندزاویه‌ای کارتخوان M3P">
   <div class="viewer-stage" id="m3pStage">
     <img class="viewer-frame active" src="assets/m3p/m3p-front.jpg" alt="نمای اصلی کارتخوان M3P" draggable="false">
@@ -227,28 +218,21 @@ footer{border-top:1px solid var(--line);padding:25px 0;text-align:center;color:v
 
 <script>
 (function(){
- const stage=document.getElementById('m3dStage'),device=document.getElementById('m3dDevice');
- if(!stage||!device)return;
- const autoBtn=document.getElementById('m3dAuto'),resetBtn=document.getElementById('m3dReset');
- const zoom=document.getElementById('m3dZoom'),zoomIn=document.getElementById('m3dZoomIn'),zoomOut=document.getElementById('m3dZoomOut');
- let rotY=-28,rotX=-10,down=false,lastX=0,lastY=0,auto=false,raf=null,scale=1;
- function paint(){device.style.transform='scale('+scale+') rotateX('+rotX+'deg) rotateY('+rotY+'deg)';}
- function stop(){auto=false;if(raf)cancelAnimationFrame(raf);raf=null;if(autoBtn){autoBtn.textContent='▶ چرخش خودکار';autoBtn.setAttribute('aria-pressed','false');}}
- function spin(){if(!auto)return;rotY+=.38;paint();raf=requestAnimationFrame(spin);}
- function start(){if(auto)return;auto=true;if(autoBtn){autoBtn.textContent='Ⅱ توقف چرخش';autoBtn.setAttribute('aria-pressed','true');}spin();}
- stage.addEventListener('pointerdown',e=>{down=true;lastX=e.clientX;lastY=e.clientY;if(stage.setPointerCapture)stage.setPointerCapture(e.pointerId);stop();});
- stage.addEventListener('pointermove',e=>{if(!down)return;rotY+=(e.clientX-lastX)*.8;rotX=Math.max(-55,Math.min(55,rotX-(e.clientY-lastY)*.55));lastX=e.clientX;lastY=e.clientY;paint();});
- stage.addEventListener('pointerup',()=>{down=false;});
- stage.addEventListener('pointercancel',()=>{down=false;});
- stage.addEventListener('lostpointercapture',()=>{down=false;});
- stage.addEventListener('dblclick',()=>{if(auto)stop();else start();});
- if(autoBtn)autoBtn.addEventListener('click',()=>auto?stop():start());
- if(resetBtn)resetBtn.addEventListener('click',()=>{stop();rotY=-28;rotX=-10;scale=1;if(zoom)zoom.value='100';paint();});
- function setZoom(v){scale=Math.max(.75,Math.min(1.3,v));if(zoom)zoom.value=String(Math.round(scale*100));paint();}
- if(zoom)zoom.addEventListener('input',()=>setZoom(Number(zoom.value)/100));
- if(zoomIn)zoomIn.addEventListener('click',()=>setZoom(scale+.05));
- if(zoomOut)zoomOut.addEventListener('click',()=>setZoom(scale-.05));
- paint();
+ const model=document.getElementById('m3pModel3D');
+ const auto=document.getElementById('m3pAutoRotate');
+ const reset=document.getElementById('m3pResetView');
+ if(!model)return;
+ if(auto)auto.addEventListener('click',()=>{
+   model.autoRotate=!model.autoRotate;
+   auto.textContent=model.autoRotate?'Ⅱ توقف چرخش':'▶ چرخش خودکار';
+   auto.setAttribute('aria-pressed',String(model.autoRotate));
+ });
+ if(reset)reset.addEventListener('click',()=>{
+   model.cameraOrbit='0deg 75deg 2.8m';
+   model.fieldOfView='30deg';
+   model.autoRotate=true;
+   if(auto){auto.textContent='Ⅱ توقف چرخش';auto.setAttribute('aria-pressed','true');}
+ });
 })();
 </script>
 <script>
