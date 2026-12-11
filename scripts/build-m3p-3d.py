@@ -121,3 +121,5 @@ out = ASSET / "m3p-photo-based-3d.glb"
 scene.export(out, file_type="glb")
 print("Generated", out, "bytes:", out.stat().st_size)
 print("Updated GIGANET branding in front and side photographs.")
+
+# Rebuild after adding scipy to the runner dependencies.
