@@ -9,6 +9,10 @@ on:
       - "scripts/build-m3p-3d.py"
       - ".github/workflows/build-m3p-3d.yml"
 
+concurrency:
+  group: giganet-m3p-branding
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
