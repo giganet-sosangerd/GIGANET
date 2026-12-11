@@ -1,11 +1,7 @@
-# GIGANET M3P gallery installer — runs on test-site updates.
 name: Install GIGANET M3P Gallery Assets
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - test-site
 
 permissions:
   contents: write
@@ -19,7 +15,6 @@ jobs:
         with:
           ref: test-site
           fetch-depth: 0
-
       - name: Install gallery images
         run: |
           set -e
@@ -32,7 +27,6 @@ jobs:
           test -f assets/m3p/m3p-battery-compartment.jpg
           test -f assets/m3p/m3p-battery-installed.jpg
           test -f assets/m3p/m3p-battery-removed.jpg
-
       - name: Commit gallery assets
         run: |
           git config user.name "github-actions[bot]"
