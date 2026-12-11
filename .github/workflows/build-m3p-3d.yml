@@ -22,7 +22,7 @@ jobs:
           ref: test-site
           fetch-depth: 0
       - name: Install image and 3D libraries
-        run: python -m pip install --upgrade pillow numpy trimesh pygltflib
+        run: python -m pip install --upgrade pillow numpy scipy trimesh pygltflib
       - name: Clean Paystar marks and build GLB
         run: python scripts/build-m3p-3d.py
       - name: Commit generated assets
