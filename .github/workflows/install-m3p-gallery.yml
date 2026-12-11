@@ -2,6 +2,11 @@ name: Install GIGANET M3P Gallery Assets
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - test-site
+    paths:
+      - m3p-gallery-assets.zip
 
 permissions:
   contents: write
@@ -14,9 +19,11 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: test-site
+          fetch-depth: 0
 
       - name: Install gallery images
         run: |
+          set -e
           test -f m3p-gallery-assets.zip
           mkdir -p assets/m3p
           unzip -o m3p-gallery-assets.zip -d .
