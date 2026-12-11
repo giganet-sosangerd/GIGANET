@@ -1,5 +1,5 @@
 # GIGANET M3P gallery installer — runs on test-site updates.
-# Trigger refresh after the gallery ZIP has been uploaded.
+# The default-branch copy enables manual dispatch; this copy runs on test-site pushes.
 name: Install GIGANET M3P Gallery Assets
 
 on:
