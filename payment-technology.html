@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071525">
+<meta name="description" content="GIGANET PAYMENT TECHNOLOGY؛ مرکز تخصصی کارتخوان، کش‌لس، لوازم جانبی و فناوری‌های پرداخت در GIGANET.">
+<title>GIGANET PAYMENT TECHNOLOGY | فناوری پرداخت</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#071525;--bg2:#0a1d31;--panel:#10263e;--panel2:#132e49;--line:#24445f;--text:#f2f8ff;--muted:#a9bdd1;--cyan:#27d4ee;--blue:#398cf0;--mint:#43e0c1;--shadow:0 22px 65px rgba(0,0,0,.28)}
+body.light{--bg:#f2f6fb;--bg2:#eaf1f8;--panel:#fff;--panel2:#e8f1f8;--line:#d4e1ed;--text:#10243a;--muted:#60758b;--shadow:0 18px 45px rgba(25,60,90,.1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;transition:background .25s,color .25s}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.container{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:100;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:2px;color:var(--cyan);font-size:25px;line-height:1}.brand small{display:block;letter-spacing:0;color:var(--muted);font-size:10px;font-weight:500;margin-top:7px}.navlinks{display:flex;align-items:center;gap:24px}.navlinks>a,.mega-trigger{font-size:13px;color:var(--muted);background:none;border:0;padding:12px 0}.navlinks>a:hover,.mega-trigger:hover{color:var(--cyan)}.actions{display:flex;gap:8px}.iconbtn,.mobilebtn{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:12px;padding:9px 12px}.mobilebtn{display:none}
+.mega-wrap{position:relative}.mega{display:none;position:absolute;top:calc(100% + 12px);right:-150px;width:min(760px,90vw);padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mega.open{display:grid}.mega a{padding:15px;border:1px solid var(--line);border-radius:14px;background:var(--bg2)}.mega a:hover{border-color:var(--cyan);transform:translateY(-2px)}.mega strong{display:block;color:var(--cyan);font-size:14px}.mega span{display:block;color:var(--muted);font-size:12px;margin-top:5px;line-height:1.8}.mega .wide{grid-column:1/-1}
+.hero{position:relative;overflow:hidden;padding:75px 0 65px;background:radial-gradient(ellipse at 18% 15%,rgba(39,212,238,.17),transparent 34%),radial-gradient(ellipse at 85% 70%,rgba(57,140,240,.18),transparent 36%),linear-gradient(135deg,var(--bg),var(--bg2))}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(39,212,238,.12);border-radius:50%;width:480px;height:480px;pointer-events:none}.hero:before{left:-230px;top:-250px}.hero:after{right:-260px;bottom:-360px;width:650px;height:650px}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:38px}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:30px;padding:7px 14px;color:var(--cyan);font-size:11px;letter-spacing:1.2px;background:rgba(39,212,238,.06)}.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 14px var(--mint)}h1{font-size:clamp(34px,5vw,58px);line-height:1.35;margin:18px 0 4px;letter-spacing:-1px}h1 span{color:var(--cyan)}.translation{font-size:clamp(18px,2.5vw,25px);color:var(--muted);font-weight:600;margin:0 0 18px}.hero-copy{color:var(--muted);line-height:2.2;font-size:14px;max-width:600px}.hero-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:25px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 19px;border-radius:12px;background:linear-gradient(110deg,var(--cyan),var(--mint));color:#05202b;font-weight:800;font-size:13px;border:0}.btn.alt{background:var(--panel);border:1px solid var(--line);color:var(--text)}.hero-note{margin-top:18px;color:var(--muted);font-size:11px}
+.stage{min-height:360px;position:relative;display:grid;place-items:center;isolation:isolate}.orbit{position:absolute;width:min(390px,90%);aspect-ratio:1;border:1px solid rgba(39,212,238,.22);border-radius:50%;box-shadow:0 0 65px rgba(39,212,238,.08),inset 0 0 55px rgba(39,212,238,.05);animation:spin 28s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;border:1px dashed rgba(57,140,240,.28);border-radius:50%;inset:28px}.orbit:after{inset:65px;border-style:solid}@keyframes spin{to{transform:rotate(360deg)}}
+.device{position:relative;width:155px;height:270px;border-radius:25px;background:linear-gradient(135deg,#f8fbff,#aab9c8 48%,#eef5fb);box-shadow:0 35px 70px rgba(0,0,0,.5),inset 0 0 0 3px rgba(255,255,255,.8);transform:rotate(-8deg);z-index:2;padding:13px 11px}.device:before{content:"";position:absolute;inset:8px;border:1px solid rgba(25,50,70,.15);border-radius:19px}.screen{height:104px;background:linear-gradient(145deg,#071525,#123b58);border-radius:12px;margin:9px 5px 12px;display:grid;place-items:center;color:#4ce4ee;font-weight:800;font-size:12px;text-align:center;box-shadow:inset 0 0 18px rgba(39,212,238,.15)}.keypad{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:0 9px}.keypad i{height:16px;border-radius:5px;background:linear-gradient(145deg,#eaf1f8,#aebdca);box-shadow:0 2px 3px rgba(0,0,0,.15)}.device-tag{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#41556a;font-size:8px;letter-spacing:2px;font-weight:900}.float-card{position:absolute;z-index:3;padding:10px 13px;border:1px solid rgba(39,212,238,.25);background:rgba(10,29,49,.88);backdrop-filter:blur(12px);border-radius:13px;color:#eafaff;font-size:11px;box-shadow:var(--shadow)}.float-card b{display:block;color:var(--cyan);font-size:12px}.fc1{top:14%;right:0}.fc2{bottom:13%;left:0}.fc3{bottom:5%;right:12%}
+.section{padding:68px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 32px}.kicker{font-size:10px;letter-spacing:1.6px;color:var(--cyan);font-weight:800}.section-head h2{font-size:clamp(23px,3vw,32px);margin:8px 0 3px}.section-head .fa-title{color:var(--muted);font-size:15px;font-weight:600;margin:0 0 10px}.section-head p{color:var(--muted);font-size:13px;line-height:2;margin:0}
+.category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.category{position:relative;overflow:hidden;min-height:245px;border:1px solid var(--line);border-radius:20px;padding:25px;background:linear-gradient(135deg,var(--panel),var(--bg2));transition:.25s}.category:hover{transform:translateY(-5px);border-color:var(--cyan);box-shadow:var(--shadow)}.category:last-child{grid-column:1/-1;min-height:190px}.cat-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.cat-icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;background:rgba(39,212,238,.1);color:var(--cyan);font-size:24px}.cat-index{color:var(--muted);font-size:11px;letter-spacing:1px}.category h3{font-size:18px;color:var(--cyan);margin:19px 0 2px}.category .fa-title{color:var(--text);font-weight:700;font-size:15px;margin:0 0 8px}.category p{color:var(--muted);font-size:12px;line-height:2;max-width:620px}.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.chips span{font-size:10px;color:var(--muted);border:1px solid var(--line);border-radius:30px;padding:5px 9px}.cat-link{display:inline-flex;margin-top:15px;color:var(--cyan);font-weight:700;font-size:12px}.category-art{position:absolute;left:20px;bottom:18px;font-size:90px;opacity:.08;transform:rotate(-12deg);pointer-events:none}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.feature{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:19px}.feature .symbol{font-size:25px;color:var(--cyan)}.feature h3{font-size:13px;margin:9px 0 2px}.feature .fa-title{font-size:11px;color:var(--muted);margin:0}.feature p{font-size:11px;line-height:1.9;color:var(--muted);margin:9px 0 0}
+.cta{padding:30px;border:1px solid var(--line);border-radius:22px;background:radial-gradient(ellipse at left,rgba(39,212,238,.13),transparent 50%),var(--panel);display:flex;align-items:center;justify-content:space-between;gap:20px}.cta h2{font-size:21px;margin:0 0 3px}.cta .fa-title{color:var(--muted);margin:0 0 7px;font-size:14px}.cta p{color:var(--muted);font-size:12px;line-height:2;margin:0}
+footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:var(--muted);font-size:11px;line-height:2.2}footer strong{color:var(--cyan)}
+@media(max-width:850px){.navlinks{gap:13px}.navlinks>a{display:none}.mega-wrap{display:block}.hero-inner{grid-template-columns:1fr;text-align:center}.hero-copy{margin:auto}.hero-actions{justify-content:center}.stage{min-height:320px}.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.nav{min-height:66px}.brand{font-size:22px}.navlinks{order:3}.mobilebtn{display:block}.mega{position:fixed;top:66px;right:4%;left:4%;width:92%;max-height:75vh;overflow:auto;grid-template-columns:1fr}.mega .wide{grid-column:auto}.hero{padding:48px 0 35px}.hero-inner{gap:14px}.stage{min-height:285px}.device{transform:scale(.85) rotate(-8deg)}.orbit{width:260px}.float-card{font-size:9px;padding:8px}.fc1{right:0}.fc2{left:0}.section{padding:48px 0}.category-grid{grid-template-columns:1fr}.category:last-child{grid-column:auto}.category{min-height:225px;padding:20px}.feature-grid{gap:9px}.feature{padding:14px}.cta{padding:22px;display:block;text-align:center}.cta .btn{margin-top:16px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="brand" href="index.html">GIGANET<small>PAYMENT TECHNOLOGY · فناوری پرداخت</small></a>
+  <nav class="navlinks" aria-label="منوی اصلی">
+   <a href="#home">خانه</a>
+   <div class="mega-wrap">
+    <button class="mega-trigger" id="megaTrigger" aria-expanded="false">محصولات و دسته‌ها ▾</button>
+    <div class="mega" id="megaMenu">
+     <a href="#pos"><strong>POS TERMINALS</strong><span>کارتخوان‌های بانکی · سیار، ثابت و اندرویدی</span></a>
+     <a href="#cashless"><strong>CASHLESS SYSTEMS</strong><span>دستگاه‌های کش‌لس و راهکارهای خودخدمت</span></a>
+     <a href="#accessories"><strong>ACCESSORIES & SPARE PARTS</strong><span>شارژر، باتری، کیف، رول و قطعات یدکی</span></a>
+     <a href="#future"><strong>FUTURE PAYMENT TECHNOLOGY</strong><span>تجهیزات و راهکارهای پرداخت آینده</span></a>
+     <a class="wide" href="#consult"><strong>EXPERT CONSULTATION · مشاوره تخصصی</strong><span>برای انتخاب محصول مناسب با GIGANET در ارتباط باشید.</span></a>
+    </div>
+   </div>
+   <a href="#features">تجربه محصول</a>
+   <a href="#consult">مشاوره و سفارش</a>
+  </nav>
+  <div class="actions">
+   <button class="iconbtn" id="themeBtn" aria-label="تغییر پوسته">☀️</button>
+   <button class="mobilebtn" id="mobileBtn" aria-label="بازکردن منو">☰</button>
+  </div>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="container hero-inner">
+  <div>
+   <div class="eyebrow"><i></i> NEXT GENERATION PAYMENT · نسل جدید پرداخت</div>
+   <h1>GIGANET <span>PAYMENT</span><br>TECHNOLOGY</h1>
+   <p class="translation">فناوری پرداخت؛ فراتر از انتظار</p>
+   <p class="hero-copy">دنیای تجهیزات پرداخت را هوشمندانه‌تر کشف کنید؛ از کارتخوان‌های بانکی و دستگاه‌های کش‌لس تا لوازم جانبی تخصصی و فناوری‌های آینده.</p>
+   <div class="hero-actions">
+    <a class="btn" href="#categories">کاوش محصولات <span>←</span></a>
+    <a class="btn alt" href="#consult">مشاوره و ثبت درخواست</a>
+   </div>
+   <p class="hero-note">PRODUCT DISCOVERY · معرفی تخصصی · انتخاب آگاهانه · پشتیبانی GIGANET</p>
+  </div>
+  <div class="stage" aria-label="تصویر مفهومی فناوری پرداخت">
+   <div class="orbit"></div>
+   <div class="device" aria-hidden="true">
+    <div class="screen">GIGANET<br><small>PAYMENT</small></div>
+    <div class="keypad"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="device-tag">PAYMENT TECHNOLOGY</div>
+   </div>
+   <div class="float-card fc1"><b>SMART PAYMENT</b>پرداخت هوشمند</div>
+   <div class="float-card fc2"><b>POS · CASHLESS</b>تجهیزات پرداخت</div>
+   <div class="float-card fc3"><b>360° EXPERIENCE</b>تجربه محصول</div>
+  </div>
+ </div>
+</section>
+<section class="section container" id="categories">
+ <div class="section-head"><div class="kicker">EXPLORE OUR ECOSYSTEM</div><h2>PAYMENT PRODUCT ECOSYSTEM</h2><p class="fa-title">اکوسیستم محصولات و تجهیزات پرداخت</p><p>یک مرکز تخصصی، با دسته‌بندی‌های مستقل و امکان توسعه برای محصولات آینده.</p></div>
+ <div class="category-grid">
+  <article class="category" id="pos"><div class="cat-top"><div class="cat-icon">▣</div><span class="cat-index">01 / POS</span></div><h3>POS TERMINALS</h3><p class="fa-title">کارتخوان‌های بانکی</p><p>معرفی مدل‌های سیار، ثابت و هوشمند همراه با تصاویر واقعی، مشخصات فنی، کاتالوگ و راهنمای انتخاب.</p><div class="chips"><span>کارتخوان سیار</span><span>کارتخوان ثابت</span><span>مدل‌های اندرویدی</span></div><a class="cat-link" href="pos-services.html">ورود به بخش کارتخوان‌ها ←</a><div class="category-art">▣</div></article>
+  <article class="category" id="cashless"><div class="cat-top"><div class="cat-icon">▤</div><span class="cat-index">02 / CASHLESS</span></div><h3>CASHLESS SYSTEMS</h3><p class="fa-title">دستگاه‌های کش‌لس</p><p>فضای اختصاصی برای معرفی دستگاه‌های پرداخت خودخدمت، مشخصات، کاربردها و راهکارهای مرتبط.</p><div class="chips"><span>خودخدمت</span><span>نمایشگر لمسی</span><span>راهکار پرداخت</span></div><a class="cat-link" href="#consult">درخواست اطلاعات کش‌لس ←</a><div class="category-art">▤</div></article>
+  <article class="category" id="accessories"><div class="cat-top"><div class="cat-icon">⌁</div><span class="cat-index">03 / ACCESSORIES</span></div><h3>ACCESSORIES & SPARE PARTS</h3><p class="fa-title">لوازم جانبی و قطعات یدکی</p><p>شارژر و آداپتور، باتری، کیف و کاور، رول حرارتی، کابل، اتصالات و قطعات یدکی؛ با بررسی سازگاری هر قطعه با مدل دستگاه.</p><div class="chips"><span>شارژر</span><span>باتری</span><span>کیف و کاور</span><span>رول حرارتی</span><span>کابل و قطعات</span></div><a class="cat-link" href="#consult">استعلام لوازم جانبی ←</a><div class="category-art">⌁</div></article>
+  <article class="category" id="future"><div class="cat-top"><div class="cat-icon">✧</div><span class="cat-index">04 / FUTURE</span></div><h3>FUTURE PAYMENT TECHNOLOGY</h3><p class="fa-title">فناوری‌ها و تجهیزات آینده پرداخت</p><p>معماری توسعه‌پذیر برای افزودن محصولات، تجهیزات و راهکارهای جدید پرداخت بدون بازطراحی ساختار اصلی.</p><div class="chips"><span>تجهیزات نوین</span><span>راهکارهای هوشمند</span><span>محصولات آینده</span></div><a class="cat-link" href="#consult">ارتباط با GIGANET ←</a><div class="category-art">✧</div></article>
+ </div>
+</section>
+<section class="section container" id="features">
+ <div class="section-head"><div class="kicker">A BETTER WAY TO CHOOSE</div><h2>SMART PRODUCT EXPERIENCE</h2><p class="fa-title">تجربه هوشمند انتخاب محصول</p><p>قابلیت‌هایی که به‌تدریج برای محصولات واجد شرایط فعال می‌شوند.</p></div>
+ <div class="feature-grid">
+  <article class="feature"><div class="symbol">⟳</div><h3>360° PRODUCT VIEW</h3><p class="fa-title">نمایش چرخشی محصول</p><p>مشاهده زوایای مختلف با تصاویر واقعی یا مدل سه‌بعدی آماده.</p></article>
+  <article class="feature"><div class="symbol">⌕</div><h3>TECHNICAL SPECS</h3><p class="fa-title">مشخصات فنی</p><p>مشاهده منظم مشخصات و جزئیات فنی تأییدشده هر محصول.</p></article>
+  <article class="feature"><div class="symbol">⇄</div><h3>SMART COMPARISON</h3><p class="fa-title">مقایسه هوشمند</p><p>مقایسه مدل‌ها بر اساس اطلاعات فنی معتبر و موجود.</p></article>
+  <article class="feature"><div class="symbol">◈</div><h3>COMPATIBILITY CHECK</h3><p class="fa-title">بررسی سازگاری</p><p>یافتن لوازم جانبی سازگار با مدل دقیق دستگاه.</p></article>
+ </div>
+</section>
+<section class="section container" id="consult">
+ <div class="cta"><div><h2>EXPERT CONSULTATION</h2><p class="fa-title">مشاوره تخصصی و ثبت درخواست</p><p>برای اطلاع از مدل‌ها، موجودی، سازگاری لوازم و شرایط سفارش با مجموعه GIGANET در ارتباط باشید.</p></div><a class="btn" href="https://wa.me/989398156811">مشاوره با دحیماوی ←</a></div>
+</section>
+</main>
+<footer><div class="container"><strong>GIGANET PAYMENT TECHNOLOGY</strong><div>فناوری پرداخت، تجهیزات و راهکارهای هوشمند</div><div>سوسنگرد، روبروی دانشگاه آزاد اسلامی</div><div>© 2026 GIGANET</div><a href="index.html">بازگشت به صفحه اصلی GIGANET</a></div></footer>
+<script>
+(function(){
+ const body=document.body,themeBtn=document.getElementById('themeBtn');
+ const saved=localStorage.getItem('giganet-theme');
+ function setTheme(t){body.classList.toggle('light',t==='light');themeBtn.textContent=t==='light'?'🌙':'☀️';document.querySelector('meta[name="theme-color"]').content=t==='light'?'#f2f6fb':'#071525'}
+ setTheme(saved||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));
+ themeBtn.addEventListener('click',()=>{const t=body.classList.contains('light')?'dark':'light';localStorage.setItem('giganet-theme',t);setTheme(t)});
+ const trigger=document.getElementById('megaTrigger'),mega=document.getElementById('megaMenu');
+ trigger.addEventListener('click',()=>{const open=mega.classList.toggle('open');trigger.setAttribute('aria-expanded',String(open))});
+ document.addEventListener('click',e=>{if(!e.target.closest('.mega-wrap')){mega.classList.remove('open');trigger.setAttribute('aria-expanded','false')}});
+ mega.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mega.classList.remove('open');trigger.setAttribute('aria-expanded','false')}));
+ const mobile=document.getElementById('mobileBtn');
+ mobile.addEventListener('click',()=>{const open=mega.classList.toggle('open');trigger.setAttribute('aria-expanded',String(open));mobile.textContent=open?'✕':'☰'});
+})();
+</script>
+</body>
+</html>
