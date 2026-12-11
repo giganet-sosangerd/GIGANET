@@ -126,3 +126,5 @@ print("Generated", out, "bytes:", out.stat().st_size)
 print("Updated GIGANET branding in front and side photographs.")
 
 # Rebuild after adding scipy to the runner dependencies.
+
+# Branding cleanup rebuild trigger.
