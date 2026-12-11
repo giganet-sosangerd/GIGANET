@@ -1,3 +1,4 @@
+# GIGANET M3P gallery installer — runs on test-site updates.
 name: Install GIGANET M3P Gallery Assets
 
 on:
